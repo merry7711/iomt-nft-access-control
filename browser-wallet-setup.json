@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-18T06:11:57.169Z",
+  "chainId": 20261117,
+  "address": "0x99B0a723aC271725B0802A78e28240C59A14575c",
+  "contract": "0xA6829C8bc593411307A7069ffe3bF52e135fA732",
+  "doctorRole": true,
+  "hasPatientConsent": false,
+  "localTestBalance": "1.0",
+  "receipts": [
+    "0xf57eeab4e3e2fad7333ccc2a34e3ee9f488a5ffde8f55bd81123874a3216716a",
+    "0xa43603ae3b881207f81177b7b6969dba85ed117e22c4c45b9a54d24d1adc61e3"
+  ],
+  "browserEvidence": "User screenshot: AccessControl missing role before grant. No successful browser transaction observed yet."
+}

@@ -1,0 +1,6 @@
+{
+  "started": "2026-12-07T12:22:03.612Z",
+  "protocol": "V3; 2 operations x 3 repeats x 3 concurrency levels x 16 transactions. Rotated order [1,4,8],[4,8,1],[8,1,4]. Separate patient, doctor, fog, admin. Eight synthetic devices. No encrypted storage in timed ledger path.",
+  "runs": [],
+  "error": "connect ECONNREFUSED 127.0.0.1:18700"
+}

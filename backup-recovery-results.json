@@ -1,0 +1,48 @@
+{
+  "date": "2026-11-18T09:43:35.397Z",
+  "scope": "Encrypted snapshot restore into separate local directory, same Windows user and host; offline administrative decryption test, NOT physician-authorized retrieval or independent disaster recovery",
+  "files": 3,
+  "archiveBytes": 2110,
+  "backupMs": 3.109399999999823,
+  "restoreMs": 749.5985000000001,
+  "tests": [
+    {
+      "name": "authenticated backup contains no unencrypted record identifier",
+      "pass": true
+    },
+    {
+      "name": "wrong recovery key rejected",
+      "pass": true
+    },
+    {
+      "name": "modified backup rejected before restore creates files",
+      "pass": true
+    },
+    {
+      "name": "authenticated traversal entry rejected",
+      "pass": true
+    },
+    {
+      "name": "all restored files match SHA256",
+      "pass": true
+    },
+    {
+      "name": "restore never overwrites an existing destination",
+      "pass": true
+    },
+    {
+      "name": "restored envelope still matches original on-chain receipt",
+      "pass": true
+    },
+    {
+      "name": "restored DPAPI key authenticates and decrypts synthetic payload",
+      "pass": true
+    }
+  ],
+  "limitations": [
+    "DPAPI recovery still requires original Windows account",
+    "Generated recovery secret retained only in protected local DPAPI file, not off-site",
+    "No power failure tested",
+    "Source writers must be quiesced for snapshot"
+  ]
+}

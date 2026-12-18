@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-18T09:42:24.824Z",
+  "pass": true,
+  "scope": "All four Java processes stopped; node3 RocksDB directory copied offline to fresh folder, then all restarted with original validator identities. Same machine/disk, not power outage.",
+  "historicalHeight": 142,
+  "historicalHash": "0x4e1c49ee097d961b618ddf84b8a6acde92ca7f8957e1c4f5cd0e1a7b55efdca2",
+  "contract": "0x079991DE74f41BFA41D1906348ac7962e1C91326",
+  "codeHash": "0xe75e0e5d61ba73965565728f3698a4678e3c2f2115eeef9e4193a79083cc5fbb",
+  "restartAndRestoreMs": 43403.0921,
+  "restoredNode": 3,
+  "stateVerifiedAfterRestart": {
+    "patient": "0x118D18877244C26BD883D4Fd0b11Dd08BEE2F134",
+    "opaqueId": "0x2bbf7317f43955878c36b0095cfede652319de8508b829184c3d1879083c1377",
+    "tokenIds": [
+      "1",
+      "1",
+      "1",
+      "1"
+    ],
+    "pass": true
+  }
+}

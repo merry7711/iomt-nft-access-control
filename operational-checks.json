@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-17T07:51:29.561Z",
+  "checks": {
+    "restartBlockProduction": true,
+    "contractPersisted": true,
+    "consentPersisted": true,
+    "pageAvailable": true,
+    "privatePathDenied": true,
+    "foreignHostDenied": true,
+    "writeMethodDenied": true
+  },
+  "browserObserved": {
+    "deploymentLoaded": true,
+    "livePermissionRead": true,
+    "absentWalletError": true,
+    "writeButtonsDisabledWithoutWallet": true,
+    "walletSigningTested": false
+  }
+}

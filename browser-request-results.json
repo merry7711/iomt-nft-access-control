@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-18T07:10:26.670Z",
+  "doctor": "0x99B0a723aC271725B0802A78e28240C59A14575c",
+  "grant": {
+    "requested": true,
+    "approved": false,
+    "expiresAt": "0",
+    "version": "0",
+    "doctorEpoch": "0",
+    "fogEpoch": "0"
+  },
+  "hasAccess": false,
+  "receipts": [
+    {
+      "hash": "0x9da7952cf542dbc6231f6c1bd449a4143ae2559234b9180a4b4a2f010c6b92f9",
+      "status": 1,
+      "block": 27230,
+      "from": "0x99B0a723aC271725B0802A78e28240C59A14575c",
+      "method": "requestAccess"
+    }
+  ],
+  "latest": 27310
+}

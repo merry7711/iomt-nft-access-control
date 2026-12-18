@@ -1,0 +1,64 @@
+{
+  "date": "2026-11-17T08:58:47.372Z",
+  "scope": "Actual Besu receipts; synthetic data; rotation clock injected, not 30 days elapsed",
+  "tests": [
+    {
+      "name": "version 2 record decrypts after chain commit",
+      "pass": true
+    },
+    {
+      "name": "rotation not due retains current key",
+      "pass": true
+    },
+    {
+      "name": "due rotation generates distinct key for next write",
+      "pass": true
+    },
+    {
+      "name": "old ciphertext and on-chain digest stay unchanged",
+      "pass": true
+    },
+    {
+      "name": "old and new records decrypt after DPAPI reload",
+      "pass": true
+    },
+    {
+      "name": "legacy version 1 record remains readable",
+      "pass": true
+    },
+    {
+      "name": "unknown key rejected",
+      "pass": true
+    },
+    {
+      "name": "key rotation lock prevents second writer",
+      "pass": true
+    },
+    {
+      "name": "clock rollback refuses new writes",
+      "pass": true
+    },
+    {
+      "name": "missing historical key fails closed",
+      "pass": true
+    },
+    {
+      "name": "modified key ID fails chain integrity verification",
+      "pass": true
+    }
+  ],
+  "receipts": [
+    {
+      "hash": "0xd84c8521129488f681a50248acafff1883d2d563f4670dc43da710ca2433e97a",
+      "block": 4233
+    },
+    {
+      "hash": "0x5126e63636520fc9c0f28abbb98da6d57541043774c8be34af9e3a7f6c8add5e",
+      "block": 4235
+    },
+    {
+      "hash": "0x3b3b94e0fde747be3d9c5e2b421cc3ba8e6b84e776bb9513bac062656c9f9b3e",
+      "block": 4239
+    }
+  ]
+}

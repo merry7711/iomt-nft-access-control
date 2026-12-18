@@ -1,0 +1,10 @@
+{
+  "date": "2026-11-18T09:08:29.671Z",
+  "hash": "0x06dc9090c8f0cb088b6b0c076fe641663009988961970d4fb0ef8f4759775a42",
+  "status": 1,
+  "from": "0x99B0a723aC271725B0802A78e28240C59A14575c",
+  "method": "requestAccess",
+  "requested": true,
+  "approved": false,
+  "hasAccess": false
+}

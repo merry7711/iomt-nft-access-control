@@ -1,0 +1,59 @@
+{
+  "date": "2026-11-18T09:25:39.148Z",
+  "hasAccess": false,
+  "approved": false,
+  "expiresAt": "0",
+  "apiStatus": {
+    "authorized": false,
+    "ready": true,
+    "record": {
+      "patient": "0x3d779cd09dE5B2307880afadDA781E4f31B5d7b2",
+      "doctor": "0x99B0a723aC271725B0802A78e28240C59A14575c",
+      "deviceId": "0xa168abe7cd10c08e28647671a704882beea01018852380e4f1aaa74e239ba8d0",
+      "contract": "0xA6829C8bc593411307A7069ffe3bF52e135fA732",
+      "chainId": "20261117",
+      "sensor": "SIMULATED_SENSOR",
+      "id": "a0f2b4c8278d11b96e3e19f832448bb4dbb3d307e8599a71681ddf88bb96fbd9",
+      "dataHash": "0xddd80ade9037ae885d175ac5fa40460e7960c7db856d5223ddd06d0dd671722b",
+      "txHash": "0xa9bf4fd805a035611f262ad95ed4287f0dff3ccd9b6819cf65ed78e6dfbd13c4",
+      "block": 35187,
+      "clinicalUse": false
+    },
+    "doctor": "0x99B0a723aC271725B0802A78e28240C59A14575c"
+  },
+  "challengeHTTP": 403,
+  "challengeResponse": {
+    "error": "رضایت جاری بیمار معتبر نیست."
+  },
+  "receipts": [
+    {
+      "hash": "0x55c460e5d20652ffe21e2607ab9847395c557f7745c1c05202744aa4574d2cb9",
+      "status": 1,
+      "block": 34417,
+      "from": "0x3d779cd09dE5B2307880afadDA781E4f31B5d7b2",
+      "approved": true
+    },
+    {
+      "hash": "0x7fb91add43d0747d170fd3bac5380908f6e735cb79d1df5faae84f92ad55493c",
+      "status": 1,
+      "block": 34649,
+      "from": "0x3d779cd09dE5B2307880afadDA781E4f31B5d7b2",
+      "approved": false
+    },
+    {
+      "hash": "0x98bc37abf630dc6ac89f55665000141d435b6e28cf88ad770b31eb572074f274",
+      "status": 1,
+      "block": 35151,
+      "from": "0x3d779cd09dE5B2307880afadDA781E4f31B5d7b2",
+      "approved": true
+    },
+    {
+      "hash": "0xd206a6d0ad94b64828d8d27096734bb4c5f009f3f37ff81f24cd99bcdc9a3e5b",
+      "status": 1,
+      "block": 35346,
+      "from": "0x3d779cd09dE5B2307880afadDA781E4f31B5d7b2",
+      "approved": false
+    }
+  ],
+  "scope": "User browser screenshot shows refusal after revocation; independent chain state and HTTP challenge denial verified. No post-revocation doctor signature submitted in this check."
+}

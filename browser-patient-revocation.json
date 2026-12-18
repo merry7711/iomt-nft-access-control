@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-18T09:13:39.463Z",
+  "patient": "0x3d779cd09dE5B2307880afadDA781E4f31B5d7b2",
+  "doctor": "0x99B0a723aC271725B0802A78e28240C59A14575c",
+  "deviceId": "0xa168abe7cd10c08e28647671a704882beea01018852380e4f1aaa74e239ba8d0",
+  "requested": true,
+  "approved": false,
+  "expiresAt": "0",
+  "hasAccess": false,
+  "receipts": [
+    {
+      "hash": "0x55c460e5d20652ffe21e2607ab9847395c557f7745c1c05202744aa4574d2cb9",
+      "status": 1,
+      "block": 34417,
+      "from": "0x3d779cd09dE5B2307880afadDA781E4f31B5d7b2",
+      "approved": true,
+      "expiresAt": "1794996552"
+    },
+    {
+      "hash": "0x7fb91add43d0747d170fd3bac5380908f6e735cb79d1df5faae84f92ad55493c",
+      "status": 1,
+      "block": 34649,
+      "from": "0x3d779cd09dE5B2307880afadDA781E4f31B5d7b2",
+      "approved": false,
+      "expiresAt": "0"
+    }
+  ]
+}

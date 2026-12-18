@@ -1,0 +1,118 @@
+{
+  "ledger": [
+    {
+      "operation": "identity",
+      "concurrency": 1,
+      "success": 48,
+      "rateMean": 0.5044671927646258,
+      "rateSD": 0.0010158585940706266,
+      "latencyMedian": 1845.2129999999888,
+      "latencyP95": 2297.1782999999996,
+      "gasMean": 145335.25,
+      "gasMin": 145326,
+      "gasMax": 145338
+    },
+    {
+      "operation": "identity",
+      "concurrency": 4,
+      "success": 48,
+      "rateMean": 2.0277006675232183,
+      "rateSD": 0.078937680267883,
+      "latencyMedian": 1913.7151000000013,
+      "latencyP95": 2349.526899999997,
+      "gasMean": 145336.25,
+      "gasMin": 145326,
+      "gasMax": 145338
+    },
+    {
+      "operation": "identity",
+      "concurrency": 8,
+      "success": 48,
+      "rateMean": 3.7455139392035326,
+      "rateSD": 0.09007714165837552,
+      "latencyMedian": 2121.8159000000014,
+      "latencyP95": 2285.0996000000014,
+      "gasMean": 145336.75,
+      "gasMin": 145314,
+      "gasMax": 145338
+    },
+    {
+      "operation": "signed_digest",
+      "concurrency": 1,
+      "success": 48,
+      "rateMean": 0.5056488170088168,
+      "rateSD": 0.003435616827489646,
+      "latencyMedian": 1840.1577999999863,
+      "latencyP95": 2262.273600000015,
+      "gasMean": 68069,
+      "gasMin": 67693,
+      "gasMax": 84805
+    },
+    {
+      "operation": "signed_digest",
+      "concurrency": 4,
+      "success": 48,
+      "rateMean": 1.9542468889657145,
+      "rateSD": 0.020164597707121274,
+      "latencyMedian": 1923.0076000000117,
+      "latencyP95": 2831.257799999992,
+      "gasMean": 68782,
+      "gasMin": 67693,
+      "gasMax": 84805
+    },
+    {
+      "operation": "signed_digest",
+      "concurrency": 8,
+      "success": 48,
+      "rateMean": 3.895998662643707,
+      "rateSD": 0.3570799143796,
+      "latencyMedian": 2039.1745999999985,
+      "latencyP95": 2460.656799999997,
+      "gasMean": 69136.75,
+      "gasMin": 67681,
+      "gasMax": 84805
+    }
+  ],
+  "fog": [
+    {
+      "devices": 1,
+      "records": 96,
+      "stageMedian": 1.1649000000033993,
+      "verifyMedian": 6.501199999998789,
+      "sumMedian": 7.90849999999773,
+      "sumP95": 12.844699999999875,
+      "cpuMsPerRecordMean": 8.770833333333334,
+      "cpuMsPerRecordSD": 1.7551078729905274,
+      "maxRSSMiB": 95.765625,
+      "rssStartMiBMin": 68.90625
+    },
+    {
+      "devices": 8,
+      "records": 768,
+      "stageMedian": 1.3863000000001193,
+      "verifyMedian": 6.800700000007055,
+      "sumMedian": 8.270799999998417,
+      "sumP95": 10.725699999999733,
+      "cpuMsPerRecordMean": 8.709635416666666,
+      "cpuMsPerRecordSD": 0.4913238537174547,
+      "maxRSSMiB": 97.1015625,
+      "rssStartMiBMin": 69.26953125
+    },
+    {
+      "devices": 32,
+      "records": 3072,
+      "stageMedian": 1.5027000000000044,
+      "verifyMedian": 7.089299999999639,
+      "sumMedian": 8.749400000000605,
+      "sumP95": 14.88459999999941,
+      "cpuMsPerRecordMean": 9.196614583333334,
+      "cpuMsPerRecordSD": 0.7985644414413923,
+      "maxRSSMiB": 95.796875,
+      "rssStartMiBMin": 71.01171875
+    }
+  ],
+  "ledgerTotal": 288,
+  "fogTotal": 3936,
+  "sourceSHA256": "aa431777726dcd528754f07d11bb71848a095d4f25a0e6c82501a2ba6c301985",
+  "node": "v24.19.0"
+}

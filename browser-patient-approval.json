@@ -1,0 +1,11 @@
+{
+  "date": "2026-11-18T09:09:44.791Z",
+  "hash": "0x55c460e5d20652ffe21e2607ab9847395c557f7745c1c05202744aa4574d2cb9",
+  "status": 1,
+  "from": "0x3d779cd09dE5B2307880afadDA781E4f31B5d7b2",
+  "method": "approveAccess",
+  "requested": true,
+  "approved": true,
+  "expiresAt": "1794996552",
+  "hasAccess": true
+}

@@ -1,0 +1,13 @@
+{
+  "name": "iomt-research-pilot",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "ethers": "6.17.0"
+  },
+  "devDependencies": {
+    "solc": "0.8.20",
+    "@openzeppelin/contracts": "4.9.6",
+    "ganache": "7.9.2"
+  }
+}

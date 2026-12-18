@@ -1,0 +1,160 @@
+{
+  "date": "2026-11-18T11:25:50.412Z",
+  "scope": "Fresh V3 deployment on existing single-node Besu; synthetic independent wallets; does not modify browser V2 deployment or consent",
+  "tests": [
+    {
+      "name": "registry cannot confirm device on Besu",
+      "pass": true
+    },
+    {
+      "name": "registry cannot approve on Besu",
+      "pass": true
+    },
+    {
+      "name": "no access without consent",
+      "pass": true
+    },
+    {
+      "name": "valid patient consent enables access",
+      "pass": true
+    },
+    {
+      "name": "registry cannot retire on Besu",
+      "pass": true
+    },
+    {
+      "name": "signed encrypted record accepted and recovered",
+      "pass": true
+    },
+    {
+      "name": "registry signature cannot retrieve physician record",
+      "pass": true
+    },
+    {
+      "name": "physician challenge cannot be reused",
+      "pass": true
+    },
+    {
+      "name": "registry qualification revocation stops access",
+      "pass": true
+    },
+    {
+      "name": "qualification regrant cannot revive consent",
+      "pass": true
+    },
+    {
+      "name": "patient renewal restores access",
+      "pass": true
+    },
+    {
+      "name": "patient revocation blocks encrypted retrieval",
+      "pass": true
+    },
+    {
+      "name": "patient retirement ends access",
+      "pass": true
+    }
+  ],
+  "transactions": [
+    {
+      "name": "register patient",
+      "hash": "0x0bfb685fffbd3a8b1fbf06eeea9f1cbd9990e2a24eabd6e1ee4135e9ff0d5390",
+      "block": 41728,
+      "status": 1
+    },
+    {
+      "name": "register fog",
+      "hash": "0x4812088dd6948a26a207d77026caacb48b014d1073754561bbb9fb7abb314de9",
+      "block": 41729,
+      "status": 1
+    },
+    {
+      "name": "qualify doctor",
+      "hash": "0xe5d5894074712c99ccd91eb4019c4c07529bb073784cc730cafce31a29336258",
+      "block": 41730,
+      "status": 1
+    },
+    {
+      "name": "signed enrollment",
+      "hash": "0xf6d30c5a382e990d125079984aeb5032fecbca21d2c48e3e995159ea1ab10e75",
+      "block": 41731,
+      "status": 1
+    },
+    {
+      "name": "forbidden admin confirm",
+      "hash": "0xaa3b126a402a6db2d4c7dcf67bf8ce93db342e45cbe368d4dd0b271546a902b4",
+      "block": 41732,
+      "status": 0
+    },
+    {
+      "name": "patient confirms",
+      "hash": "0x261be0bbbe3470e960015ce140f660f1cca89bf7b8c3931e4aa860f481304ded",
+      "block": 41733,
+      "status": 1
+    },
+    {
+      "name": "doctor requests",
+      "hash": "0x0ffba641d133cc5964803e253af2e7416bf93b8a2b6fb3d88741cffb86129913",
+      "block": 41734,
+      "status": 1
+    },
+    {
+      "name": "forbidden admin approve",
+      "hash": "0x35824bd0c21a3e9493e758e4acc0fd8b1264311071f4db23d0485d49ff6dffaa",
+      "block": 41735,
+      "status": 0
+    },
+    {
+      "name": "patient approves",
+      "hash": "0x6d44816f2677d9a3352e385b3ca196af4e059aeafd144e07d32f1e5f006b2486",
+      "block": 41736,
+      "status": 1
+    },
+    {
+      "name": "forbidden admin retire",
+      "hash": "0x38cb892423be2b8fe7a569ca598d085ebab9b6eebad8088800d11c72033b29e5",
+      "block": 41737,
+      "status": 0
+    },
+    {
+      "name": "signed digest",
+      "hash": "0xf5a5ba08f8ceaa5d6d5bce782bc3b3bb8b87af0c5cce8f185038ca0dd86c4e70",
+      "block": 41738,
+      "status": 1
+    },
+    {
+      "name": "revoke role",
+      "hash": "0xc8c748e5966fea12e768e62804564b358e387645039103ae4e2c38777d4c3c9b",
+      "block": 41740,
+      "status": 1
+    },
+    {
+      "name": "regrant role",
+      "hash": "0xca0e3bfcc1d79ab3a57d50580f428f3df676cacc72cb22defe0ad1563b2ef980",
+      "block": 41741,
+      "status": 1
+    },
+    {
+      "name": "renew consent",
+      "hash": "0xa70ae8dbc66904dfdaf8783784ac504ee22a0897e17e1cfb9f93a0005eb0e7c9",
+      "block": 41742,
+      "status": 1
+    },
+    {
+      "name": "patient revokes",
+      "hash": "0x88cba36603d0857d2f457792cf37f84d940ce4f0ed36e98ea29ec09344f5fd05",
+      "block": 41743,
+      "status": 1
+    },
+    {
+      "name": "patient retires",
+      "hash": "0x93c15b5ed373aa6e62547748a850101de01cfb6f2b723258745a4165e92a18d7",
+      "block": 41744,
+      "status": 1
+    }
+  ],
+  "network": "besu/v25.7.0/windows-x86_64/openjdk-java-21",
+  "contract": "0x5751B84A3Bd159441d2833b4d2De55f217Baada6",
+  "sourceSHA256": "aa431777726dcd528754f07d11bb71848a095d4f25a0e6c82501a2ba6c301985",
+  "finished": "2026-11-18T11:26:09.564Z"
+}

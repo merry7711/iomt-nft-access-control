@@ -1,0 +1,1083 @@
+{
+  "started": "2026-11-18T09:35:37.381Z",
+  "environment": "4 Besu 25.7 validators on ONE Windows host; QBFT 2s; 384MiB heap each; not independent machines",
+  "tests": [
+    {
+      "name": "four validators and connected peers",
+      "pass": true,
+      "evidence": {
+        "validators": [
+          "0x8544d8178c0d8cb86ed4941730f48d17e6e7ae71",
+          "0x93e48f6916b055febea602ece5d8f4b4d6f57eda",
+          "0xd462bb47aa83b7d5eab5aa85d6b364066494a46c",
+          "0xdf4422c65eb51d7797b9dd5694abaf7952566176"
+        ],
+        "peerCount": "0x3"
+      }
+    },
+    {
+      "name": "contract state mutation succeeds on four nodes",
+      "pass": true,
+      "evidence": {
+        "hash": "0x557d3cf1c15ffc86ac3f8d851e96fa22edcdaa7587cc4a564b60c76175529bc5",
+        "block": 18,
+        "ms": 2191.7105,
+        "gas": "145338"
+      }
+    },
+    {
+      "name": "one stopped validator preserves progress and transaction inclusion",
+      "pass": true,
+      "evidence": {
+        "before": 84,
+        "receipt": {
+          "hash": "0xa3e0023e448d9ac758642d9dd7054c558dcc0169be06569b84bafe1fa12a76d9",
+          "block": 85,
+          "ms": 5250.618400000007,
+          "gas": "145338"
+        }
+      }
+    },
+    {
+      "name": "two stopped validators halt new commits in observation window",
+      "pass": true,
+      "evidence": {
+        "before": 85,
+        "after": 85,
+        "settleMs": 8000,
+        "observationMs": 14000
+      }
+    },
+    {
+      "name": "quorum restoration resumes commits",
+      "pass": true,
+      "evidence": {
+        "before": 115,
+        "after": 118,
+        "transaction": "0x5683d7c98c9e2006e28fb3d8dc6a3d46d36b565ceac22502241a642e7cb8e83c"
+      }
+    },
+    {
+      "name": "fourth validator rejoins and agrees on block hash",
+      "pass": true,
+      "evidence": {
+        "height": 118,
+        "hash": "0x04e56711de17c235dfa105b1895736d0b55472c613a3d31fe2736c21a35f7bcc"
+      }
+    }
+  ],
+  "load": [
+    {
+      "operation": "registerPatient",
+      "concurrency": 1,
+      "repeat": 1,
+      "count": 16,
+      "success": 16,
+      "errors": [],
+      "wallMs": 31834.1121,
+      "confirmedTxPerSecond": 0.5026055053691917,
+      "medianMs": 2198.903199999999,
+      "p95Ms": 2384.6525,
+      "maxMs": 2384.6525,
+      "transactions": [
+        {
+          "hash": "0xdbd790cc34bf86f2490403b5ec955d2e09d9fcbcade1de8788e97e3837aa9ef5",
+          "block": 19,
+          "ms": 2220.4413000000004,
+          "gas": "145326"
+        },
+        {
+          "hash": "0x9655a0c6c945c571fa6fbde4c4d5052076d3820ea2af653ece1bb62cb7f192bc",
+          "block": 20,
+          "ms": 1181.6437999999998,
+          "gas": "145338"
+        },
+        {
+          "hash": "0x1372fa0ccd56c24ecf1b859d4e7170989307f33baaeb121cbe9e9d77c3ad2224",
+          "block": 21,
+          "ms": 2242.9563,
+          "gas": "145338"
+        },
+        {
+          "hash": "0xbc9b49b904cc06d3d418702b1f358a8b43d4aed6a9a6b87eff2a8d754ae875ac",
+          "block": 22,
+          "ms": 2185.5502000000015,
+          "gas": "145338"
+        },
+        {
+          "hash": "0xc9f93e2155166a2ddf05d36e4decf85740205df985b85b4084424acd17567362",
+          "block": 23,
+          "ms": 1170.5470000000005,
+          "gas": "145338"
+        },
+        {
+          "hash": "0xf14f34d6e01270fde7788bf515e7504a384724424b2d551264f712eea5a635a5",
+          "block": 24,
+          "ms": 2198.903199999999,
+          "gas": "145338"
+        },
+        {
+          "hash": "0xbe1d730f16d938a743ee76ded3a06940a4559c2b9541e4848bbc535bdeda3ab4",
+          "block": 25,
+          "ms": 2204.4421,
+          "gas": "145338"
+        },
+        {
+          "hash": "0x27703ac76b1e527c8dfdf59c58b3066ac6022f05163c9614902517eae4877298",
+          "block": 26,
+          "ms": 2384.6525,
+          "gas": "145338"
+        },
+        {
+          "hash": "0x09c5bf3be6303f7d29aec5b67f6ff8314adbe25628591a60f71582d93677a0fd",
+          "block": 27,
+          "ms": 1239.8728999999985,
+          "gas": "145338"
+        },
+        {
+          "hash": "0xdf56af010971f71b141ea24b1adfe119310cbc2495ba0de334c2a7c9069d8218",
+          "block": 28,
+          "ms": 2199.2597000000023,
+          "gas": "145338"
+        },
+        {
+          "hash": "0x1fdedede663f381b213c83625ea351afe3dd933111084824125812e6d77453d8",
+          "block": 29,
+          "ms": 2206.0580999999984,
+          "gas": "145338"
+        },
+        {
+          "hash": "0xf72b006d7a72ddf9c04686c9d3db89c148ea593173356a3eccd23db06bc1d6d3",
+          "block": 30,
+          "ms": 2258.1052999999993,
+          "gas": "145338"
+        },
+        {
+          "hash": "0xde7cef5232ac6c1d7fd8737ebfafacf963dfcc161bef335e8ebb32934483f067",
+          "block": 31,
+          "ms": 1190.1720000000023,
+          "gas": "145338"
+        },
+        {
+          "hash": "0x30b7e6942744793128aadfde694db69b127ea25b77e1c2c6c7556bef860ad049",
+          "block": 32,
+          "ms": 2191.3273999999983,
+          "gas": "145338"
+        },
+        {
+          "hash": "0x0e6e50b6104c21a8b3c8ce8e32298ab9381cc4365aea5735edada2d59a05e601",
+          "block": 33,
+          "ms": 2171.2122000000018,
+          "gas": "145338"
+        },
+        {
+          "hash": "0xb6c8dc1aead6d2bafda0aadfa2489e2ef004af98a80542cb927da4e82dd4c4c7",
+          "block": 34,
+          "ms": 2201.675599999995,
+          "gas": "145338"
+        }
+      ]
+    },
+    {
+      "operation": "registerPatient",
+      "concurrency": 1,
+      "repeat": 2,
+      "count": 16,
+      "success": 16,
+      "errors": [],
+      "wallMs": 31313.401099999995,
+      "confirmedTxPerSecond": 0.5109633395907288,
+      "medianMs": 2181.1238999999987,
+      "p95Ms": 2234.8721000000005,
+      "maxMs": 2234.8721000000005,
+      "transactions": [
+        {
+          "hash": "0x4e56778d48180a941147c65aaa21436f50e07fb57e52ab8d92ed8c01fa175328",
+          "block": 35,
+          "ms": 2193.5156999999963,
+          "gas": "145326"
+        },
+        {
+          "hash": "0xa345f76abfc0396da9056099f4e0e842b5b15fd4e4fc567748d9600f09369b6b",
+          "block": 36,
+          "ms": 1164.2994000000035,
+          "gas": "145338"
+        },
+        {
+          "hash": "0x0f8b8c35a73e3076fff25b19496e7a463f58c7c8ab6b19c1adb48706dace45ca",
+          "block": 37,
+          "ms": 2206.0589000000036,
+          "gas": "145338"
+        },
+        {
+          "hash": "0xcda630c0484390e4c2fc6d4e401cb01487673097cafbc1cd86d6c61bf2cb9cfb",
+          "block": 38,
+          "ms": 2158.904499999997,
+          "gas": "145338"
+        },
+        {
+          "hash": "0xfd70bd27effedda7cb9589e82874c6351f5b73bf3beba9ac3888c39d826913a2",
+          "block": 39,
+          "ms": 2234.8721000000005,
+          "gas": "145338"
+        },
+        {
+          "hash": "0x4fcd1e8e4d1a974b3059f425f065ccdd71d1d23f4cc112bd7272b02732e09c90",
+          "block": 40,
+          "ms": 1149.1846000000005,
+          "gas": "145338"
+        },
+        {
+          "hash": "0x31156a08b916386247ba611031f1eabb287715c4c3775d5062d58ad304359a34",
+          "block": 41,
+          "ms": 2172.029500000004,
+          "gas": "145338"
+        },
+        {
+          "hash": "0x82fcc3320b6469d19d75854b76d0a55f99b7e51993d7ac6cd67a98815f97856d",
+          "block": 42,
+          "ms": 2190.7517000000007,
+          "gas": "145338"
+        },
+        {
+          "hash": "0xeee3aab8ec4f755808e8368f41d84206330047eb7fbd3c55195913c90ca88c80",
+          "block": 43,
+          "ms": 2193.788499999995,
+          "gas": "145338"
+        },
+        {
+          "hash": "0x3a6c571a955a403fcabfd7d1ecbd2aeb14fddd49632ad26fccbe50511f48be2c",
+          "block": 44,
+          "ms": 2163.294600000001,
+          "gas": "145326"
+        },
+        {
+          "hash": "0x94470f1a75db083f688cfaa2775479840476aab45ecf47366d4b74cdb347fa2c",
+          "block": 45,
+          "ms": 1176.177800000005,
+          "gas": "145338"
+        },
+        {
+          "hash": "0x8b730f991a86c87f502355932bd2e8808de7192919cc0c31c73e761649256a8c",
+          "block": 46,
+          "ms": 2190.4326,
+          "gas": "145326"
+        },
+        {
+          "hash": "0xe97aaa22f341b26fd770bd9e496bf02ef1465cb78f3588866efb5b5e78be7d23",
+          "block": 47,
+          "ms": 2181.1238999999987,
+          "gas": "145338"
+        },
+        {
+          "hash": "0x9103f7e5ca06511a33d72facbb8a39e76088fcf2e75594618cdd2317b5ca4044",
+          "block": 48,
+          "ms": 2186.3704,
+          "gas": "145338"
+        },
+        {
+          "hash": "0x0119e3919aaa037d2a5098f0bb28a09dab92b50dbe13906ed4617836118fd8f2",
+          "block": 49,
+          "ms": 2183.962900000013,
+          "gas": "145338"
+        },
+        {
+          "hash": "0x6e83648b6ce3b0c00e3b21359a16cc1e7653af67868222cb0a03be9855bc6f9d",
+          "block": 50,
+          "ms": 1221.7209000000003,
+          "gas": "145338"
+        }
+      ]
+    },
+    {
+      "operation": "registerPatient",
+      "concurrency": 1,
+      "repeat": 3,
+      "count": 16,
+      "success": 16,
+      "errors": [],
+      "wallMs": 32182.651899999997,
+      "confirmedTxPerSecond": 0.49716226151021453,
+      "medianMs": 2173.847099999999,
+      "p95Ms": 2239.659700000004,
+      "maxMs": 2239.659700000004,
+      "transactions": [
+        {
+          "hash": "0xb5860efa9ce022ad3f7b38e38b92f1eeba006e8c03c598129a78eba04707536d",
+          "block": 51,
+          "ms": 2182.535799999998,
+          "gas": "145338"
+        },
+        {
+          "hash": "0x8d931b95d74cd678402a107002b61e3a045926653b4a7d00ccde2ba13524a02a",
+          "block": 52,
+          "ms": 2205.4161999999924,
+          "gas": "145338"
+        },
+        {
+          "hash": "0xc56cae67bcb83447a3c3151f30c79a7141f0985473b898c89448efa063712b31",
+          "block": 53,
+          "ms": 2188.1882999999943,
+          "gas": "145338"
+        },
+        {
+          "hash": "0xd3fb9dff280fb1cee5010d9d8e75acb378d5dd2deea3b0d83aca196d0674e478",
+          "block": 54,
+          "ms": 2174.4976000000024,
+          "gas": "145338"
+        },
+        {
+          "hash": "0x0d53d5c87253aab68000242c979661ddb4f53c29729d8898183c5632a910b608",
+          "block": 55,
+          "ms": 1145.1478999999963,
+          "gas": "145338"
+        },
+        {
+          "hash": "0xb3544a85fe6692dd9a678651dd57880cf7eebaee91b2bf1b67decb98bcc86606",
+          "block": 56,
+          "ms": 2173.847099999999,
+          "gas": "145338"
+        },
+        {
+          "hash": "0x56c15c568b215a77374fe6c2cbeb95f94023e787f9cf9d603012de257ff0ee33",
+          "block": 57,
+          "ms": 2195.9393999999884,
+          "gas": "145338"
+        },
+        {
+          "hash": "0xcd2e35871ccd2852f7a4bc580c2fa2b3336fcf39f95f1d3f19b13a375c9aa12c",
+          "block": 58,
+          "ms": 2183.7746999999945,
+          "gas": "145338"
+        },
+        {
+          "hash": "0x4aeaf10c04ed44a04c239200021004a405debe850427e3e3e961020728ee4b8c",
+          "block": 59,
+          "ms": 2239.659700000004,
+          "gas": "145338"
+        },
+        {
+          "hash": "0x5902a6480c63a707e4a195dedf0ae3c8fb233ec72e388c8a7e4a348596d75c80",
+          "block": 60,
+          "ms": 1144.4447999999975,
+          "gas": "145338"
+        },
+        {
+          "hash": "0x10e0b4d9498e3bf4ce7474ffcd982b1a94a19c53b637d16c145f4d553b285e3d",
+          "block": 61,
+          "ms": 2196.8185999999987,
+          "gas": "145326"
+        },
+        {
+          "hash": "0x44ad14afc0dd2ce76d398e6f334e9a5476bbe9e7d76e72b30dda0844c62aba3c",
+          "block": 62,
+          "ms": 2163.1543999999994,
+          "gas": "145338"
+        },
+        {
+          "hash": "0xf6afd9d8fa75791a2c2b3b586fd7e89f052af71b4e965e9a482eb19372d2db25",
+          "block": 63,
+          "ms": 2166.522299999997,
+          "gas": "145326"
+        },
+        {
+          "hash": "0xdc97e1bdb64c22105a24c32d2cfc732e5cc770978be79a7c86770b65975fafc9",
+          "block": 64,
+          "ms": 2162.5377000000008,
+          "gas": "145338"
+        },
+        {
+          "hash": "0xc5501fbad7ff9727450aa66abec713c9123d78b9a36aad83a5c3b9bb47ab25dc",
+          "block": 65,
+          "ms": 1162.7782000000007,
+          "gas": "145338"
+        },
+        {
+          "hash": "0xbae3e8a187e10dd36c50446d74dbbdf6ea9815c5d03eba7450929aad810a979b",
+          "block": 66,
+          "ms": 2171.0242,
+          "gas": "145338"
+        }
+      ]
+    },
+    {
+      "operation": "registerPatient",
+      "concurrency": 4,
+      "repeat": 1,
+      "count": 16,
+      "success": 16,
+      "errors": [],
+      "wallMs": 8602.050399999993,
+      "confirmedTxPerSecond": 1.8600216525120585,
+      "medianMs": 2320.4305999999924,
+      "p95Ms": 2416.4618000000046,
+      "maxMs": 2416.4618000000046,
+      "transactions": [
+        {
+          "hash": "0xbbbf5fda75fb5d3967861cc7a1df5422a7ffbdbaea5666800934e5c08b094c45",
+          "block": 67,
+          "ms": 2416.4618000000046,
+          "gas": "145326"
+        },
+        {
+          "hash": "0x6e23b43b11d79a7c19631aaa660bbd5c2537aa4fe3c3f5abe2ac26474f79ae76",
+          "block": 67,
+          "ms": 2388.0729000000138,
+          "gas": "145338"
+        },
+        {
+          "hash": "0x28f5fefdad1ea19a210a2f1100687d051ad62fdc64b4c0696b74b0e9f88aeb38",
+          "block": 67,
+          "ms": 2355.755099999995,
+          "gas": "145338"
+        },
+        {
+          "hash": "0xe0f2baef5bd2d9a0ebbb4004830b9dc50885630da5c659c78ec96dd59e62d1df",
+          "block": 67,
+          "ms": 2329.2025999999896,
+          "gas": "145338"
+        },
+        {
+          "hash": "0xa2a9229c0bbe2bb772840cf828814129187d3a3ebd86e034166f61c7a565b7c4",
+          "block": 68,
+          "ms": 1372.568499999994,
+          "gas": "145338"
+        },
+        {
+          "hash": "0x6d5750a51ab67784e10394c54f7fe442bfc464b7c91b2c2e5d2f47f79e455c35",
+          "block": 68,
+          "ms": 1357.8580999999976,
+          "gas": "145338"
+        },
+        {
+          "hash": "0x0b2f6d68d65b5d00f5dba8d7fe472afe7ba151869b945484fb36b96e1bc098da",
+          "block": 68,
+          "ms": 1341.1984000000084,
+          "gas": "145338"
+        },
+        {
+          "hash": "0xcb31844743eeb00b5e80de41274264805afa382c9a0f33b5a273100f68dfc4b4",
+          "block": 68,
+          "ms": 1322.648399999991,
+          "gas": "145326"
+        },
+        {
+          "hash": "0x27cf8d47cab59257788bba7f22193c76004354bface6b0e7c2d5369f6ed83113",
+          "block": 69,
+          "ms": 2350.020199999999,
+          "gas": "145326"
+        },
+        {
+          "hash": "0x99b7e5dd11814f64c8dc36b0a6052ee72fa8847c8aa5ed52fa7fe79525ccc9c3",
+          "block": 69,
+          "ms": 2324.866200000004,
+          "gas": "145338"
+        },
+        {
+          "hash": "0xb488a281f53aaf0f27ddec6beefda9a3c0ef7e63ea0db65e6c14c57df375536a",
+          "block": 69,
+          "ms": 2299.8223,
+          "gas": "145338"
+        },
+        {
+          "hash": "0x7db933ac7fe8d630873fa647f22c285661f542c8608bdb2bfd4f5ff7e08aff14",
+          "block": 69,
+          "ms": 2275.036500000002,
+          "gas": "145338"
+        },
+        {
+          "hash": "0xc1aae2d67fbb2978683412acb7d662b45ab25a0ad1a0153a8b0c6dd42a76a195",
+          "block": 70,
+          "ms": 2369.8401000000013,
+          "gas": "145326"
+        },
+        {
+          "hash": "0x2412b2fdb6d841592fe8a405f6ef3ab8e4608cc0b5f0faf4578a3bab8387d33e",
+          "block": 70,
+          "ms": 2345.7813000000024,
+          "gas": "145338"
+        },
+        {
+          "hash": "0xb98a2d2f1f7e869cfbc06c234a2a85daeb803593e43d771eca16b11f8d2c4666",
+          "block": 70,
+          "ms": 2320.4305999999924,
+          "gas": "145326"
+        },
+        {
+          "hash": "0xb30a065b49593541e6024ce1647504676e8ccffc03ded9eb39e543c9e7b7ac85",
+          "block": 70,
+          "ms": 2298.679999999993,
+          "gas": "145338"
+        }
+      ]
+    },
+    {
+      "operation": "registerPatient",
+      "concurrency": 4,
+      "repeat": 2,
+      "count": 16,
+      "success": 16,
+      "errors": [],
+      "wallMs": 7719.118199999997,
+      "confirmedTxPerSecond": 2.0727756183342296,
+      "medianMs": 1642.4194000000134,
+      "p95Ms": 2350.1138999999966,
+      "maxMs": 2350.1138999999966,
+      "transactions": [
+        {
+          "hash": "0x7bd13b52dafcd9d5f8ad82ae6910c98d8a19c1bd2cb8e844e742c27d706844b0",
+          "block": 71,
+          "ms": 1324.7983999999997,
+          "gas": "145338"
+        },
+        {
+          "hash": "0x8385fd559b60000e5ee128f5082284f9701e187c0b4b2f9fd77282e5c2b6b187",
+          "block": 71,
+          "ms": 1308.143499999991,
+          "gas": "145338"
+        },
+        {
+          "hash": "0xf1f50808d1395bd64a24609e720b2d3f79fd7ba8229c3e0dc76deb09ac2a1380",
+          "block": 71,
+          "ms": 1284.9710999999952,
+          "gas": "145338"
+        },
+        {
+          "hash": "0xf736e9f911a789d6ea0bf5dbe94df62547af474edd9ffdcd25188ba9a936c75f",
+          "block": 71,
+          "ms": 1259.5654000000068,
+          "gas": "145338"
+        },
+        {
+          "hash": "0xde22945dc3623dd93b667554293ad5120a349181752461d6088d69c5b18cc1f5",
+          "block": 72,
+          "ms": 2350.1138999999966,
+          "gas": "145338"
+        },
+        {
+          "hash": "0x92b2835fe916106337999ffd3fbf22ed75ee20a0f8354f139302ac1a4a1a7515",
+          "block": 72,
+          "ms": 2324.4801000000007,
+          "gas": "145338"
+        },
+        {
+          "hash": "0x684658d52fb793a86a423c57c6f53cc53dded00b73d06988493cd5d519affd4a",
+          "block": 72,
+          "ms": 2302.7976000000053,
+          "gas": "145338"
+        },
+        {
+          "hash": "0xa212effb4069a0e70f2c39ec4927ce724cacfcf2153e055f2f455e4f8ccadb52",
+          "block": 72,
+          "ms": 2283.4890999999916,
+          "gas": "145338"
+        },
+        {
+          "hash": "0xd2d59b946c2b02f0d6278381986165d858d74b8c6bd83e4cecca4c8353e2ed07",
+          "block": 73,
+          "ms": 2319.7226999999984,
+          "gas": "145338"
+        },
+        {
+          "hash": "0x136eaa2d1052173e7d40425a5f394b5aa58b1356e2bf2235f3e65a24fe8812ac",
+          "block": 73,
+          "ms": 2296.8992,
+          "gas": "145338"
+        },
+        {
+          "hash": "0x4792ed2b8d88f6591729fd7b7588284c38824a7a93bc1c9cd184671672ee93bc",
+          "block": 73,
+          "ms": 2272.2021999999997,
+          "gas": "145326"
+        },
+        {
+          "hash": "0x2d1c32e046824675bf89874fbd8ce828b6dee747c78ec777f2139184d52cb7f7",
+          "block": 73,
+          "ms": 2251.374800000005,
+          "gas": "145326"
+        },
+        {
+          "hash": "0x13996af85212ef6b0515e6e155cfba654fe26726f635504d265fc216ceb4a750",
+          "block": 74,
+          "ms": 1642.4194000000134,
+          "gas": "145338"
+        },
+        {
+          "hash": "0x498444d1e749dbbb639da885e601245432db2beb6f6491621f3ebe9b11327cd4",
+          "block": 74,
+          "ms": 1619.7179999999935,
+          "gas": "145338"
+        },
+        {
+          "hash": "0x6aa2995663da190280b68bab9fe1eb28e674a45c50f9a8942d57420611cc2607",
+          "block": 74,
+          "ms": 1599.0782000000036,
+          "gas": "145338"
+        },
+        {
+          "hash": "0xb6eb2adf8809f49abade3ed683d8e8948a67743e61354554bf3fa0754da9bfad",
+          "block": 74,
+          "ms": 1583.9518000000098,
+          "gas": "145338"
+        }
+      ]
+    },
+    {
+      "operation": "registerPatient",
+      "concurrency": 4,
+      "repeat": 3,
+      "count": 16,
+      "success": 16,
+      "errors": [],
+      "wallMs": 8112.985499999995,
+      "confirmedTxPerSecond": 1.9721469981673219,
+      "medianMs": 1435.903600000005,
+      "p95Ms": 2804.8882000000012,
+      "maxMs": 2804.8882000000012,
+      "transactions": [
+        {
+          "hash": "0x87865d733fec4c4aad90903082745d8cbef233ce319a866d0f205cabfdb0f0ef",
+          "block": 75,
+          "ms": 1434.3266000000003,
+          "gas": "145326"
+        },
+        {
+          "hash": "0xec483b21c4797b9f8fabfb6d8c428c6d968746038597be42cc85e768120b6eeb",
+          "block": 75,
+          "ms": 1391.786699999997,
+          "gas": "145326"
+        },
+        {
+          "hash": "0x9650614933b5e6adacd45b2cea055748312cc2d2ee0628d7bfd1255465fb5946",
+          "block": 75,
+          "ms": 1364.5727000000043,
+          "gas": "145338"
+        },
+        {
+          "hash": "0xf4359f0f9c97e31bf83d1001ea5ae0d1c2627dd169e4b488a7c18f26bf34ac7d",
+          "block": 75,
+          "ms": 1317.6805000000022,
+          "gas": "145338"
+        },
+        {
+          "hash": "0xee33e2fae6e7707461d2e1422c5daceb98fba6ca210fcc62d3fbe7f69161ef26",
+          "block": 76,
+          "ms": 2804.8882000000012,
+          "gas": "145338"
+        },
+        {
+          "hash": "0x442c9ed9cf15f5cfcc93ff44d98ed00ea11eb54866b9cd47b4803fb4bb000646",
+          "block": 76,
+          "ms": 2790.67760000001,
+          "gas": "145326"
+        },
+        {
+          "hash": "0x3dbe3e1c0b0e7509d49fee88d2bbcdb95523db577f1238c3748ad60123f612f7",
+          "block": 76,
+          "ms": 2777.9755000000005,
+          "gas": "145338"
+        },
+        {
+          "hash": "0x1b96908e8e836fada2252a2805f633c0d01b064d60280933654e2eb55295ec66",
+          "block": 76,
+          "ms": 2765.6503999999986,
+          "gas": "145338"
+        },
+        {
+          "hash": "0x1e33000a5a815799ad16c7a612b60a59b42155086f593376c98268628f9ba4f9",
+          "block": 77,
+          "ms": 1435.903600000005,
+          "gas": "145338"
+        },
+        {
+          "hash": "0x1730015f09e88698d4bf698a9ab04a12af6adb3a8f34cd9dfc4dcde27c25887c",
+          "block": 77,
+          "ms": 1398.3889999999956,
+          "gas": "145326"
+        },
+        {
+          "hash": "0x01b97597e5d70b90af50adb7ecb03b4fcea285680a60cd7fe9482ffd74639138",
+          "block": 77,
+          "ms": 1287.0377000000008,
+          "gas": "145338"
+        },
+        {
+          "hash": "0xb6b48f12cc33a526337b5277ce91bfa9862ee55f8069ff5c1e4d4f6481d1e4d4",
+          "block": 77,
+          "ms": 1261.1826999999903,
+          "gas": "145338"
+        },
+        {
+          "hash": "0xe3cea1f20eca0c4544b937dc1ff5d67fb9e8f4b27dd8e8958c75d3baeee33832",
+          "block": 78,
+          "ms": 2342.4753000000055,
+          "gas": "145338"
+        },
+        {
+          "hash": "0x52c69d85c6698b414ff8d62200d971cc336b9cee19a009fa0d506bde928e3665",
+          "block": 78,
+          "ms": 2312.6177000000025,
+          "gas": "145338"
+        },
+        {
+          "hash": "0xc5c1e3cb86b8d3dd2ca1187e695268f2757e1d2687543603bacb2af778eb4e55",
+          "block": 78,
+          "ms": 2284.5620999999956,
+          "gas": "145338"
+        },
+        {
+          "hash": "0x883cf403aa307368cf39d8a25b7c23ca8d82e48bff6cb1dab7055b66d68ae226",
+          "block": 78,
+          "ms": 2253.5652999999875,
+          "gas": "145338"
+        }
+      ]
+    },
+    {
+      "operation": "registerPatient",
+      "concurrency": 8,
+      "repeat": 1,
+      "count": 16,
+      "success": 16,
+      "errors": [],
+      "wallMs": 4301.007700000002,
+      "confirmedTxPerSecond": 3.7200584411880944,
+      "medianMs": 1626.30799999999,
+      "p95Ms": 2625.7256999999954,
+      "maxMs": 2625.7256999999954,
+      "transactions": [
+        {
+          "hash": "0x7f0b848cb0001bac08b130607f21642cd0d042c794966cb5d395ceeeed13d63e",
+          "block": 79,
+          "ms": 1626.30799999999,
+          "gas": "145338"
+        },
+        {
+          "hash": "0xc794140dc0cf7788057efa21e839ef54a00d4182d1d87406673ac0b7505e6cc0",
+          "block": 79,
+          "ms": 1599.7681000000011,
+          "gas": "145338"
+        },
+        {
+          "hash": "0xa18e894ea2409ed94ae7b254d02852dbeb2573fd5f0221ac021b2820821ecc6d",
+          "block": 79,
+          "ms": 1577.701299999986,
+          "gas": "145338"
+        },
+        {
+          "hash": "0x2b8bb4a264f7ad28080284fcf8a7200e906ca47043d6751dd484268f326921d6",
+          "block": 79,
+          "ms": 1547.8466999999946,
+          "gas": "145338"
+        },
+        {
+          "hash": "0x9530a69ff296617f156e829921951d77570db9f6707bd99cc8daf03823f2391c",
+          "block": 79,
+          "ms": 1521.7874999999913,
+          "gas": "145338"
+        },
+        {
+          "hash": "0xb860ffa60c164fdc984bad6f704a4ba1e3c2e575b521c8727ed2832151299c3c",
+          "block": 79,
+          "ms": 1496.6742999999988,
+          "gas": "145338"
+        },
+        {
+          "hash": "0x807c9912f92d2e218cb50166017b1b160b8913bf61a6ef1735b14b3a30503fcd",
+          "block": 79,
+          "ms": 1477.4079999999958,
+          "gas": "145338"
+        },
+        {
+          "hash": "0x7f4caccb33b1f4c079b839b7a81650e24412ae8e2ebb3901bac292780012a580",
+          "block": 79,
+          "ms": 1456.768299999996,
+          "gas": "145338"
+        },
+        {
+          "hash": "0xdbe53b628fc71a092f4142633de0c902f64fa41483e6a1d7389d133137024e9e",
+          "block": 80,
+          "ms": 2625.7256999999954,
+          "gas": "145338"
+        },
+        {
+          "hash": "0x7a9f2e15cdb37cc87d41d89d3022e9978f4c630466d651feece0e5d6cbc63e38",
+          "block": 80,
+          "ms": 2599.588100000008,
+          "gas": "145338"
+        },
+        {
+          "hash": "0x8e2f641658ee4deed0179d5539c969b2cc2d148f1ff9cd9ba989ababaa96d839",
+          "block": 80,
+          "ms": 2561.3987999999954,
+          "gas": "145338"
+        },
+        {
+          "hash": "0xcb21da1b6502baa819a35a1be6b203e0c7e631ae436ec0a5ddf4f49fa4e97d07",
+          "block": 80,
+          "ms": 2534.2690000000002,
+          "gas": "145338"
+        },
+        {
+          "hash": "0x1663b36d984e18cf6c144aba20c92db702afd74792015483a74d0d33c26f93b8",
+          "block": 80,
+          "ms": 2506.4493000000075,
+          "gas": "145338"
+        },
+        {
+          "hash": "0xbd3d22b064d3b366b73ad76efc82d3b0e91bb0f1d51c371340e82a40233b1076",
+          "block": 80,
+          "ms": 2480.468399999998,
+          "gas": "145338"
+        },
+        {
+          "hash": "0x33f3f24c2729dd0d76dced14715b7c3b4540c24c37be275f98ab68cdcbe7e0de",
+          "block": 80,
+          "ms": 2461.36050000001,
+          "gas": "145338"
+        },
+        {
+          "hash": "0xa00f6013acdee06313a7cd8dc3112937ab27338fe84e7b4ff3f70da10cf799c1",
+          "block": 80,
+          "ms": 2434.9753999999957,
+          "gas": "145338"
+        }
+      ]
+    },
+    {
+      "operation": "registerPatient",
+      "concurrency": 8,
+      "repeat": 2,
+      "count": 16,
+      "success": 16,
+      "errors": [],
+      "wallMs": 4096.225099999996,
+      "confirmedTxPerSecond": 3.9060353397082634,
+      "medianMs": 1500.046199999997,
+      "p95Ms": 2557.592100000009,
+      "maxMs": 2557.592100000009,
+      "transactions": [
+        {
+          "hash": "0x3d47d8583453da696d8445b2b1ff23bc562e6c293876847a893bfc52703ae51d",
+          "block": 81,
+          "ms": 1500.046199999997,
+          "gas": "145338"
+        },
+        {
+          "hash": "0xaa0a09bdabd1560742397f297e89b450f03d240e8a3e57c0f6a6c043de88d95a",
+          "block": 81,
+          "ms": 1479.9040999999852,
+          "gas": "145338"
+        },
+        {
+          "hash": "0x3221d1cbdb9cf66061d7acf64e1a94b6264cdd7fcaffe8832d90de7457e4ada9",
+          "block": 81,
+          "ms": 1465.326700000005,
+          "gas": "145326"
+        },
+        {
+          "hash": "0x817ae0adcaee4933ae12a46ede73373e9a45bf6f9fdb6494112082b7ece443e9",
+          "block": 81,
+          "ms": 1448.421199999997,
+          "gas": "145338"
+        },
+        {
+          "hash": "0x9526eefa6d6638d05e7d7fd7e1203f6ee04ed274095177858e3f8d4a7037b5fb",
+          "block": 81,
+          "ms": 1425.6892999999982,
+          "gas": "145326"
+        },
+        {
+          "hash": "0x50eff201a7a502770aabf9f6615d5b0889b1ca23405eaf7a79a187f9d0e06a5b",
+          "block": 81,
+          "ms": 1412.3808999999892,
+          "gas": "145338"
+        },
+        {
+          "hash": "0x494f34d78b7720779d6df5ba87972127490fbe1b68d1b18e6b13aad7543d253e",
+          "block": 81,
+          "ms": 1398.8509999999806,
+          "gas": "145326"
+        },
+        {
+          "hash": "0x79d734a9c7d9df1632ac0b44fbe824aa7a4c6828072669aef15d6743e7d230de",
+          "block": 81,
+          "ms": 1385.075199999992,
+          "gas": "145338"
+        },
+        {
+          "hash": "0xc6bea04f5e609eddcb1e39655e7e5daf4033fd02abef268fa13f554841bbd558",
+          "block": 82,
+          "ms": 2557.592100000009,
+          "gas": "145338"
+        },
+        {
+          "hash": "0x1f1be1feb7f242e2a95bccb8433ba967a3a18c0dab9766bd4f60ade77d51314d",
+          "block": 82,
+          "ms": 2545.681500000006,
+          "gas": "145338"
+        },
+        {
+          "hash": "0x4c5c7652cb95764fc9fc2fbd3d2032700d82c131ee20f5a17cc31c80de5eb93c",
+          "block": 82,
+          "ms": 2533.885500000004,
+          "gas": "145338"
+        },
+        {
+          "hash": "0xd32ba2a14afa93c21bf2cb1ada68f318ac8ac2175f4537ee60df9b6f77c7972c",
+          "block": 82,
+          "ms": 2521.2778999999864,
+          "gas": "145326"
+        },
+        {
+          "hash": "0xd85b79be3f8bc6a2038a68a58464f7e5870c3260f74ea08ce62a27d6f5de6af6",
+          "block": 82,
+          "ms": 2508.9740000000165,
+          "gas": "145338"
+        },
+        {
+          "hash": "0xa0cf88708e1065079fdc6e608300d4c284e03f8b220189243fb9271d73d8f92c",
+          "block": 82,
+          "ms": 2487.4041000000143,
+          "gas": "145326"
+        },
+        {
+          "hash": "0xe9099995d79672b598adfeab85fb4e3c42c1e4285bcaafb044ddae84eddee78c",
+          "block": 82,
+          "ms": 2461.410999999993,
+          "gas": "145338"
+        },
+        {
+          "hash": "0xaf3f838f0f5edfc99adf4766067e32a43493166cbae9f2ec8af98eb67ed00016",
+          "block": 82,
+          "ms": 2447.1565999999875,
+          "gas": "145338"
+        }
+      ]
+    },
+    {
+      "operation": "registerPatient",
+      "concurrency": 8,
+      "repeat": 3,
+      "count": 16,
+      "success": 16,
+      "errors": [],
+      "wallMs": 3030.2310999999754,
+      "confirmedTxPerSecond": 5.280125334335104,
+      "medianMs": 1422.7431000000215,
+      "p95Ms": 1557.9442999999737,
+      "maxMs": 1557.9442999999737,
+      "transactions": [
+        {
+          "hash": "0xeea44859139549e8796bf6e1cc5b0b3048f3f34b3ea783ed11c94d85f327f45e",
+          "block": 83,
+          "ms": 1557.9442999999737,
+          "gas": "145338"
+        },
+        {
+          "hash": "0x480db7929eb1ef470d05818117411e7aba0f73cfea9e52c1d7e34c57e98de55c",
+          "block": 83,
+          "ms": 1528.3864999999932,
+          "gas": "145326"
+        },
+        {
+          "hash": "0xdb8161f144db5c950c452266ca8b8e0e43cc8caa0ef279948fe804b7be13ab48",
+          "block": 83,
+          "ms": 1502.9445000000123,
+          "gas": "145338"
+        },
+        {
+          "hash": "0xdfaaab53bd7abb4d5b8277d2031c898ad89b8b06384363e4b3645a1a52d119a4",
+          "block": 83,
+          "ms": 1486.726399999985,
+          "gas": "145338"
+        },
+        {
+          "hash": "0x0e17c7229c5622cda1a61edaffa90b59f48e8959749fc50de579cbbc2b1816e4",
+          "block": 83,
+          "ms": 1472.3641000000061,
+          "gas": "145326"
+        },
+        {
+          "hash": "0x2167f017e82e99b87b0dac569b767166d87f7228393527fab870bebae7eb6cae",
+          "block": 83,
+          "ms": 1455.0372999999963,
+          "gas": "145338"
+        },
+        {
+          "hash": "0xf2f08554e93ece18bc822c5a3656b72e6949e7b70dbd22baa53dfa0150ba060f",
+          "block": 83,
+          "ms": 1438.5211999999883,
+          "gas": "145338"
+        },
+        {
+          "hash": "0x0b4e68a0c9397ef9bc70985d23ef5e28ac7cf5a49f32c5fab19644b172db18e3",
+          "block": 83,
+          "ms": 1422.7431000000215,
+          "gas": "145326"
+        },
+        {
+          "hash": "0xf11168208b40761001fdea05836fd010079adc0403743cdddf8db2f16163f429",
+          "block": 84,
+          "ms": 1428.3268000000098,
+          "gas": "145338"
+        },
+        {
+          "hash": "0x25797d0ff397876dcd24f80b36b28f097115eed1891a6142302239c3ed28b0a5",
+          "block": 84,
+          "ms": 1408.0840000000026,
+          "gas": "145338"
+        },
+        {
+          "hash": "0x59bff402a29ff3509a83d452bdf3a190d30e32f96797f3e702fa7aae6981dbf6",
+          "block": 84,
+          "ms": 1387.897800000006,
+          "gas": "145338"
+        },
+        {
+          "hash": "0x330753ddff80314c681124e657b25a8d9fd6393c16f78df1c3191cde1d95b5d9",
+          "block": 84,
+          "ms": 1366.7093000000168,
+          "gas": "145338"
+        },
+        {
+          "hash": "0x776ca4542cf60d2034e573df63abf5200d68bf2f9d7c44a3c35c6cf6111a1542",
+          "block": 84,
+          "ms": 1354.862300000008,
+          "gas": "145338"
+        },
+        {
+          "hash": "0x7b37f50669ef16a1980e7a96acc8f3c15a772ad08a179626579d3fd9eca91001",
+          "block": 84,
+          "ms": 1342.782199999987,
+          "gas": "145338"
+        },
+        {
+          "hash": "0xbde6558033b60a81ab000b0cbe94582801b301723ba7d2675769fb63afe0595c",
+          "block": 84,
+          "ms": 1330.2416999999841,
+          "gas": "145326"
+        },
+        {
+          "hash": "0xc38ccf51de2aadfcf0375a4da7dee5861e73a9e4d32e872b5d4415aed4f2ce3d",
+          "block": 84,
+          "ms": 1317.4428999999946,
+          "gas": "145326"
+        }
+      ]
+    }
+  ],
+  "transactions": [
+    {
+      "hash": "0x557d3cf1c15ffc86ac3f8d851e96fa22edcdaa7587cc4a564b60c76175529bc5",
+      "block": 18,
+      "ms": 2191.7105,
+      "gas": "145338"
+    }
+  ],
+  "version": "besu/v25.7.0/windows-x86_64/openjdk-java-21",
+  "sourceSHA256": "6bf15c68269b1c0657afc5e0ece0da10c324781341f6649659d6f7a5a9c1ca16",
+  "contract": "0x079991DE74f41BFA41D1906348ac7962e1C91326",
+  "harnessNote": "Initial test runner hung on inherited child-process pipe after restart; saved load and fault observations retained. Process lifecycle helper changed to ignored stdio; recovery checks resumed separately. No node data reset.",
+  "finished": "2026-11-18T09:40:56.028Z"
+}

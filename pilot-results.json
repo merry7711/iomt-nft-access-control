@@ -1,0 +1,225 @@
+{
+  "date": "2026-11-17T08:26:50.590Z",
+  "network": "besu/v25.7.0/windows-x86_64/openjdk-java-21",
+  "consensus": "QBFT",
+  "validators": 1,
+  "sensor": "SIMULATED_SENSOR",
+  "clinicalUse": false,
+  "sourceSHA256": "6bf15c68269b1c0657afc5e0ece0da10c324781341f6649659d6f7a5a9c1ca16",
+  "tests": [
+    {
+      "name": "authorized encrypted record recovered",
+      "pass": true
+    },
+    {
+      "name": "wrong account denied",
+      "pass": true
+    },
+    {
+      "name": "ciphertext contains no plaintext",
+      "pass": true
+    },
+    {
+      "name": "DPAPI reopen after process context reload",
+      "pass": true
+    },
+    {
+      "name": "forged device signature rejected",
+      "pass": true
+    },
+    {
+      "name": "changed signed hash rejected",
+      "pass": true
+    },
+    {
+      "name": "signature for different chain rejected",
+      "pass": true
+    },
+    {
+      "name": "expired device message rejected",
+      "pass": true
+    },
+    {
+      "name": "single use doctor challenge enforced",
+      "pass": true
+    },
+    {
+      "name": "expired doctor challenge denied using injected clock",
+      "pass": true
+    },
+    {
+      "name": "tampered encrypted file rejected",
+      "pass": true
+    },
+    {
+      "name": "wrong storage key rejected by authenticated encryption",
+      "pass": true
+    },
+    {
+      "name": "wrong chain rejected by vault",
+      "pass": true
+    },
+    {
+      "name": "wrong code hash rejected by vault",
+      "pass": true
+    },
+    {
+      "name": "RPC error fails closed with injected transport failure",
+      "pass": true
+    },
+    {
+      "name": "DPAPI modified key copy rejected",
+      "pass": true
+    },
+    {
+      "name": "failed commit rename preserves staged record",
+      "pass": true
+    },
+    {
+      "name": "role revocation blocks file",
+      "pass": true
+    },
+    {
+      "name": "role regrant does not restore file access",
+      "pass": true
+    },
+    {
+      "name": "renewed patient consent restores file",
+      "pass": true
+    },
+    {
+      "name": "replayed device message rejected on Besu",
+      "pass": true
+    },
+    {
+      "name": "patient revoke blocks file",
+      "pass": true
+    },
+    {
+      "name": "real Besu block time expiry blocks stored record",
+      "pass": true
+    }
+  ],
+  "transactions": [
+    {
+      "label": "deploy",
+      "hash": "0xc7260259c32da04b1d952624d6d20e3ca15f1c7eb5213f3228b3f8d6f48c2874",
+      "block": 2297,
+      "gasUsed": "3534460",
+      "receiptWaitMs": 1185
+    },
+    {
+      "label": "register patient",
+      "hash": "0x67fb9f5ddba399c6cc02da526127f7acceb78446acee84086071b4a10a743752",
+      "block": 2298,
+      "gasUsed": "145338",
+      "receiptWaitMs": 815
+    },
+    {
+      "label": "register fog",
+      "hash": "0x1a626b2c857b6528a1e891c10f1e4e18ebe03f5743b4c7d171a81fbc3c6731e5",
+      "block": 2299,
+      "gasUsed": "95649",
+      "receiptWaitMs": 881
+    },
+    {
+      "label": "grant doctor",
+      "hash": "0x32cd099b60560f3dd393dcf965722fc8bffa567cc74ee9441ccf8098b782732f",
+      "block": 2300,
+      "gasUsed": "51437",
+      "receiptWaitMs": 1295
+    },
+    {
+      "label": "device signed enrollment",
+      "hash": "0x5eb40a825d5ebd34e14b74b5cb7cfc6332ccc4a3df7a39d1434aa212da726f46",
+      "block": 2301,
+      "gasUsed": "131197",
+      "receiptWaitMs": 834
+    },
+    {
+      "label": "patient confirms device",
+      "hash": "0x6b06345c0ce1a9a6d93554027c6e870cf717e7a4f593081320f88bdd2323b375",
+      "block": 2302,
+      "gasUsed": "28910",
+      "receiptWaitMs": 920
+    },
+    {
+      "label": "doctor requests",
+      "hash": "0x99db58fd1ddbdfe4a3136bb5fded1f99aad221e3c59996842489c176a300f6e3",
+      "block": 2303,
+      "gasUsed": "51182",
+      "receiptWaitMs": 734
+    },
+    {
+      "label": "patient approves",
+      "hash": "0x84d9ed72883ce5b8a45050921674a66edd3ffaeacff94b91210b7e05b6396c8a",
+      "block": 2304,
+      "gasUsed": "95499",
+      "receiptWaitMs": 1274
+    },
+    {
+      "label": "signed simulated record",
+      "hash": "0xcf8e37d6d5c14a63818a488ca8d2142cb359b60d0e8cbcf4132f2ce86b8e9dff",
+      "block": 2306,
+      "gasUsed": "84793",
+      "receiptWaitMs": 1375
+    },
+    {
+      "label": "record for commit recovery",
+      "hash": "0xe9faab9a8eb5d19bfb464de865e6158ccdf3a4a03a24b99475afb4fa77978bb8",
+      "block": 2311,
+      "gasUsed": "67717",
+      "receiptWaitMs": 874
+    },
+    {
+      "label": "revoke doctor role",
+      "hash": "0x9ec33c4a04af981143a4560c309c00dc1fa1797a2e6c63d154538ff9bda50351",
+      "block": 2312,
+      "gasUsed": "54184",
+      "receiptWaitMs": 783
+    },
+    {
+      "label": "regrant doctor role",
+      "hash": "0xb08bc3bbf7c163fc2fbed27c47f2e9b0c82387ec2dfede796551962e70de6d89",
+      "block": 2314,
+      "gasUsed": "51437",
+      "receiptWaitMs": 1368
+    },
+    {
+      "label": "patient renews consent",
+      "hash": "0x53de95c3604399e761f98ead0d86292012fbb7b1e09e4498f4b36bc89346be37",
+      "block": 2315,
+      "gasUsed": "78399",
+      "receiptWaitMs": 863
+    },
+    {
+      "label": "patient revokes consent",
+      "hash": "0x20772e1f52225d3b2d2d71bc1ba319786a2da44afb422a56dc2fc958fe15f28f",
+      "block": 2316,
+      "gasUsed": "51639",
+      "receiptWaitMs": 755
+    },
+    {
+      "label": "restore synthetic demo consent",
+      "hash": "0xdcc36d55a2dd64dddf5f9c01b2f7257158c13ed862c6c1721d0ebdcc85a87e95",
+      "block": 2317,
+      "gasUsed": "78399",
+      "receiptWaitMs": 736
+    },
+    {
+      "label": "short consent for real clock expiry",
+      "hash": "0x2b2067c9867283f2cc8b20d3b9d71382ec9521dd4facbc574dd514ce3cb83282",
+      "block": 2318,
+      "gasUsed": "58499",
+      "receiptWaitMs": 1356
+    },
+    {
+      "label": "restore consent after expiry test",
+      "hash": "0xfaf42c76544f23701e6c51876e51a7dea5073e6b2a92f10a41e895a7b473364a",
+      "block": 2326,
+      "gasUsed": "58499",
+      "receiptWaitMs": 1329
+    }
+  ],
+  "limitation": "Single-node smoke test, not load benchmark, BFT test or real sensor test. Timings start after promise construction and are not full end-to-end latency."
+}

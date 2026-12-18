@@ -1,0 +1,28 @@
+{
+  "patient": "0x3d779cd09dE5B2307880afadDA781E4f31B5d7b2",
+  "doctor": "0x99B0a723aC271725B0802A78e28240C59A14575c",
+  "deviceId": "0xa168abe7cd10c08e28647671a704882beea01018852380e4f1aaa74e239ba8d0",
+  "contract": "0xA6829C8bc593411307A7069ffe3bF52e135fA732",
+  "chainId": "20261117",
+  "sensor": "SIMULATED_SENSOR",
+  "date": "2026-11-18T08:11:00.474Z",
+  "confirmed": false,
+  "hasAccess": false,
+  "receipts": [
+    {
+      "label": "register synthetic browser patient",
+      "hash": "0x30d6958123265163296698c45de0bbf9e56025dc7938278b4991f5e66a9f2025",
+      "block": 30933
+    },
+    {
+      "label": "local test credit only",
+      "hash": "0xdff186f8dd2f6ffc7b697e90610d1b8ef86b948f20f084454ea737aa48b92444",
+      "block": 30934
+    },
+    {
+      "label": "enroll new simulated device",
+      "hash": "0x9d027fd5657c4e332648e7fe34b23501ada313d291537071cf6d5e7f4dde8261",
+      "block": 30935
+    }
+  ]
+}

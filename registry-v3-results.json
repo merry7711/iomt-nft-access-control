@@ -1,0 +1,280 @@
+{
+  "date": "2026-12-07T12:20:43.068Z",
+  "scope": "Fresh local Ganache; not Besu/Sepolia or clinical testing",
+  "sourceSHA256": "aa431777726dcd528754f07d11bb71848a095d4f25a0e6c82501a2ba6c301985",
+  "compiler": "0.8.20+commit.a1b79de6.Emscripten.clang",
+  "settings": {
+    "optimizer": {
+      "enabled": true,
+      "runs": 1000
+    },
+    "evmVersion": "paris",
+    "outputSelection": {
+      "*": {
+        "*": [
+          "abi",
+          "evm.bytecode",
+          "evm.deployedBytecode"
+        ]
+      }
+    }
+  },
+  "tests": [
+    {
+      "name": "valid confirmed enrollment and signed submission",
+      "pass": true
+    },
+    {
+      "name": "roleless registration rejected",
+      "pass": true
+    },
+    {
+      "name": "zero device wallet rejected",
+      "pass": true
+    },
+    {
+      "name": "duplicate ID cannot overwrite",
+      "pass": true
+    },
+    {
+      "name": "device wallet cannot be reused",
+      "pass": true
+    },
+    {
+      "name": "foreign fog cannot register",
+      "pass": true
+    },
+    {
+      "name": "forged enrollment signature rejected",
+      "pass": true
+    },
+    {
+      "name": "wrong patient cannot confirm",
+      "pass": true
+    },
+    {
+      "name": "unconfirmed device cannot request",
+      "pass": true
+    },
+    {
+      "name": "wrong patient request rejected",
+      "pass": true
+    },
+    {
+      "name": "wrong patient cannot approve",
+      "pass": true
+    },
+    {
+      "name": "doctor role required",
+      "pass": true
+    },
+    {
+      "name": "duplicate requests rejected",
+      "pass": true
+    },
+    {
+      "name": "unapproved submission rejected",
+      "pass": true
+    },
+    {
+      "name": "wrong fog submission rejected",
+      "pass": true
+    },
+    {
+      "name": "forged data signature rejected",
+      "pass": true
+    },
+    {
+      "name": "tampered hash rejected",
+      "pass": true
+    },
+    {
+      "name": "zero digest rejected",
+      "pass": true
+    },
+    {
+      "name": "replayed signed record rejected",
+      "pass": true
+    },
+    {
+      "name": "signature from different contract rejected",
+      "pass": true
+    },
+    {
+      "name": "signature from different chain rejected",
+      "pass": true
+    },
+    {
+      "name": "expired message rejected",
+      "pass": true
+    },
+    {
+      "name": "unbounded message lifetime rejected",
+      "pass": true
+    },
+    {
+      "name": "grant expiry enforced at exact boundary",
+      "pass": true
+    },
+    {
+      "name": "revocation enforced",
+      "pass": true
+    },
+    {
+      "name": "reapproval cannot revive old signatures",
+      "pass": true
+    },
+    {
+      "name": "doctor role revocation enforced",
+      "pass": true
+    },
+    {
+      "name": "fog role revocation enforced",
+      "pass": true
+    },
+    {
+      "name": "retired device cannot submit or reactivate",
+      "pass": true
+    },
+    {
+      "name": "NFT transfer rejected",
+      "pass": true
+    },
+    {
+      "name": "NFT operator approval rejected",
+      "pass": true
+    },
+    {
+      "name": "duplicate patient opaque ID rejected",
+      "pass": true
+    },
+    {
+      "name": "zero fog rejected",
+      "pass": true
+    },
+    {
+      "name": "grant maximum duration enforced",
+      "pass": true
+    },
+    {
+      "name": "client successful request approve submit revoke; no local success fallback",
+      "pass": true
+    },
+    {
+      "name": "doctor regrant does not revive consent or old signature",
+      "pass": true
+    },
+    {
+      "name": "fog regrant requires new patient approval",
+      "pass": true
+    },
+    {
+      "name": "new fog ID cannot restore retired account role",
+      "pass": true
+    },
+    {
+      "name": "doctor renounce also invalidates consent on regrant",
+      "pass": true
+    },
+    {
+      "name": "fog renounce also invalidates consent on regrant",
+      "pass": true
+    },
+    {
+      "name": "redundant role grant does not invalidate good consent",
+      "pass": true
+    },
+    {
+      "name": "vault ciphertext at rest and authorized retrieval",
+      "pass": true
+    },
+    {
+      "name": "vault wrong doctor rejected",
+      "pass": true
+    },
+    {
+      "name": "vault challenge cannot be replayed",
+      "pass": true
+    },
+    {
+      "name": "vault revoked access denied at retrieval",
+      "pass": true
+    },
+    {
+      "name": "vault role regrant still denied without renewed consent",
+      "pass": true
+    },
+    {
+      "name": "vault expiry denied at retrieval",
+      "pass": true
+    },
+    {
+      "name": "vault tampered ciphertext rejected against chain event",
+      "pass": true
+    },
+    {
+      "name": "vault wrong encryption key cannot decrypt",
+      "pass": true
+    },
+    {
+      "name": "vault wrong network denied",
+      "pass": true
+    },
+    {
+      "name": "vault wrong code hash denied",
+      "pass": true
+    },
+    {
+      "name": "vault RPC failure fails closed",
+      "pass": true
+    },
+    {
+      "name": "vault expired challenge rejected",
+      "pass": true
+    },
+    {
+      "name": "vault uncommitted record unavailable",
+      "pass": true
+    },
+    {
+      "name": "compromised admin cannot approve as another patient",
+      "pass": true
+    },
+    {
+      "name": "admin granting itself doctor role does not create patient consent",
+      "pass": true
+    },
+    {
+      "name": "registry cannot retire patient device",
+      "pass": true
+    },
+    {
+      "name": "role mutation emits auditable role event",
+      "pass": true
+    },
+    {
+      "name": "registry cannot confirm patient device",
+      "pass": true
+    },
+    {
+      "name": "registry cannot overwrite registered patient identity",
+      "pass": true
+    },
+    {
+      "name": "registry with fog role cannot reassign existing device",
+      "pass": true
+    },
+    {
+      "name": "registry can suspend physician but regrant requires patient renewal",
+      "pass": true
+    },
+    {
+      "name": "V2 enrollment domain rejected by V3",
+      "pass": true
+    },
+    {
+      "name": "V2 data domain rejected by V3",
+      "pass": true
+    }
+  ]
+}

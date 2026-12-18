@@ -1,0 +1,46 @@
+{
+  "date": "2026-11-18T07:36:42.216Z",
+  "scope": "Simulated DOM and wallet adapter, actual ethers BrowserProvider and Besu transactions; no real browser extension",
+  "tests": [
+    {
+      "name": "missing extension fails closed",
+      "pass": true
+    },
+    {
+      "name": "user rejects connection",
+      "pass": true
+    },
+    {
+      "name": "wrong chain cannot enable writes",
+      "pass": true
+    },
+    {
+      "name": "account event during async connection cannot revive signer",
+      "pass": true
+    },
+    {
+      "name": "valid simulated wallet connects",
+      "pass": true
+    },
+    {
+      "name": "reconnection does not duplicate event listeners",
+      "pass": true
+    },
+    {
+      "name": "disconnect disables writes",
+      "pass": true
+    },
+    {
+      "name": "patient revoke through web handler has real Besu receipt",
+      "pass": true
+    },
+    {
+      "name": "patient approve through web handler has real Besu receipt",
+      "pass": true
+    },
+    {
+      "name": "deployment refresh invalidates previous signer",
+      "pass": true
+    }
+  ]
+}

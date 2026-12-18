@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-18T07:36:28.465Z",
+  "scope": "Actual MetaMask doctor request verified earlier; patient approval/revocation and device signing executed by Node on Besu; synthetic data only",
+  "doctor": "0x99B0a723aC271725B0802A78e28240C59A14575c",
+  "tests": [
+    {
+      "name": "browser doctor request exists on chain",
+      "pass": true
+    },
+    {
+      "name": "request alone does not authorize data",
+      "pass": true
+    },
+    {
+      "name": "patient approval enables access",
+      "pass": true
+    },
+    {
+      "name": "encrypted record commits against actual Besu receipt",
+      "pass": true
+    },
+    {
+      "name": "revocation disables access",
+      "pass": true
+    },
+    {
+      "name": "fog cannot submit after patient revocation",
+      "pass": true
+    }
+  ],
+  "transactions": [
+    {
+      "label": "synthetic patient approves browser doctor",
+      "hash": "0x9c6f711bfde327f4c0ea58a50dbc0a869ed0e06a1567115d3266779b258907c3",
+      "block": 28860
+    },
+    {
+      "label": "device signed synthetic record for browser doctor",
+      "hash": "0xb58de466449255ecb01acb649a1a0c234f34fdbaa1384771b20244805ef9c846",
+      "block": 28862
+    },
+    {
+      "label": "synthetic patient revokes browser doctor",
+      "hash": "0xcf57f41ab9ce1e54af4c720225e3aa6c931dac9f2597f2240ef87e76597dfe6c",
+      "block": 28863
+    }
+  ],
+  "doctorFileRetrievalTested": false,
+  "patientBrowserSigningTested": false,
+  "cleanupRequired": false
+}

@@ -1,0 +1,11 @@
+{
+  "networkLabel": "Besu 25.7.0 / QBFT / 1 validator / SYNTHETIC",
+  "chainId": "20261117",
+  "rpcUrl": "http://127.0.0.1:18545",
+  "address": "0xA6829C8bc593411307A7069ffe3bF52e135fA732",
+  "codeHash": "0x2975ec0a1c2fab968dc1f3655095dbb48205b8ff99ee0a045737c34bfe777fa0",
+  "patient": "0x0a68364e3c6750D86A2a9fb1EC96DD410328428D",
+  "doctor": "0x67Ed8Ce97FeaD711744ff8A28f12eF09d3AD0c09",
+  "deviceId": "0x260e1458fd3b43a129a91b90142b866c041b425237248e7c40d69284aa9856ac",
+  "sensor": "SIMULATED_SENSOR"
+}

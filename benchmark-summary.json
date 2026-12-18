@@ -1,0 +1,71 @@
+{
+  "method": "Arithmetic mean of 3 run throughputs; pooled nearest-rank percentiles over 48 receipts per operation/concurrency. Four colocated validators. Not saturation or clinical latency.",
+  "rows": [
+    {
+      "operation": "identity",
+      "concurrency": 1,
+      "repeats": 3,
+      "success": 48,
+      "meanRunTxPerSecond": 0.503577035490045,
+      "minRunTxPerSecond": 0.49716226151021453,
+      "maxRunTxPerSecond": 0.5109633395907288,
+      "medianMs": 2183.7746999999945,
+      "p95Ms": 2242.9563
+    },
+    {
+      "operation": "identity",
+      "concurrency": 4,
+      "repeats": 3,
+      "success": 48,
+      "meanRunTxPerSecond": 1.96831475633787,
+      "minRunTxPerSecond": 1.8600216525120585,
+      "maxRunTxPerSecond": 2.0727756183342296,
+      "medianMs": 2275.036500000002,
+      "p95Ms": 2777.9755000000005
+    },
+    {
+      "operation": "identity",
+      "concurrency": 8,
+      "repeats": 3,
+      "success": 48,
+      "meanRunTxPerSecond": 4.302073038410487,
+      "minRunTxPerSecond": 3.7200584411880944,
+      "maxRunTxPerSecond": 5.280125334335104,
+      "medianMs": 1500.046199999997,
+      "p95Ms": 2561.3987999999954
+    },
+    {
+      "operation": "signed_digest",
+      "concurrency": 1,
+      "repeats": 3,
+      "success": 48,
+      "meanRunTxPerSecond": 0.502624391424402,
+      "minRunTxPerSecond": 0.4999769245025064,
+      "maxRunTxPerSecond": 0.5041154393352979,
+      "medianMs": 1883.8389000000025,
+      "p95Ms": 2354.382599999997
+    },
+    {
+      "operation": "signed_digest",
+      "concurrency": 4,
+      "repeats": 3,
+      "success": 48,
+      "meanRunTxPerSecond": 1.9881738617288507,
+      "minRunTxPerSecond": 1.9251650561317342,
+      "maxRunTxPerSecond": 2.0461321465289446,
+      "medianMs": 1981.2937000000093,
+      "p95Ms": 2787.077500000014
+    },
+    {
+      "operation": "signed_digest",
+      "concurrency": 8,
+      "repeats": 3,
+      "success": 48,
+      "meanRunTxPerSecond": 3.969937432130859,
+      "minRunTxPerSecond": 3.795650165931596,
+      "maxRunTxPerSecond": 4.252000552972663,
+      "medianMs": 2072.8352000000014,
+      "p95Ms": 2107.010799999989
+    }
+  ]
+}

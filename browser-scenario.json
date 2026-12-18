@@ -1,0 +1,8 @@
+{
+  "patient": "0x3d779cd09dE5B2307880afadDA781E4f31B5d7b2",
+  "doctor": "0x99B0a723aC271725B0802A78e28240C59A14575c",
+  "deviceId": "0xa168abe7cd10c08e28647671a704882beea01018852380e4f1aaa74e239ba8d0",
+  "contract": "0xA6829C8bc593411307A7069ffe3bF52e135fA732",
+  "chainId": "20261117",
+  "sensor": "SIMULATED_SENSOR"
+}

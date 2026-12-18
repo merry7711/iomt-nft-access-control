@@ -1,0 +1,10 @@
+{
+  "date": "2026-11-17T09:00:47.925Z",
+  "sensor": "SIMULATED_SENSOR",
+  "recordId": "bc989a86168c13f03ca2bd45137707068923b6fecb5303d88a10a22fd8dd97f6",
+  "txHash": "0x8f2f551bec34c4f9d30cd527b94b1123114a396936796a715646992e45cf0425",
+  "block": 4363,
+  "formatVersion": 2,
+  "automaticRotationPolicyDays": 30,
+  "retrievalVerified": true
+}

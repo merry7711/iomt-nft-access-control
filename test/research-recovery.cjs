@@ -1,0 +1,12 @@
+const fs=require('fs'),path=require('path'),assert=require('assert/strict'),{spawnSync}=require('child_process'),{ethers}=require('ethers'),keys=require('../ops/keyring.cjs');
+const root=path.join(__dirname,'..'),file=path.join(root,'research-besu-results.json'),report=JSON.parse(fs.readFileSync(file)),runtime='C:/Users/merry/tmp/iomt-four-validator';
+const ps=Array.from({length:4},(_,i)=>new ethers.JsonRpcProvider(`http://127.0.0.1:${18600+i}`,undefined,{cacheTimeout:-1}));ps.forEach(p=>p.pollingInterval=400);
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));async function until(fn){const end=Date.now()+120000;while(Date.now()<end){try{if(await fn())return;}catch{}await sleep(1000);}throw Error('Recovery timeout');}
+async function test(name,fn){try{report.tests.push({name,pass:true,evidence:await fn()});console.log('PASS '+name);}catch(e){report.tests.push({name,pass:false,error:e.message});throw e;}finally{fs.writeFileSync(file,JSON.stringify(report,null,2));}}
+async function main(){
+ report.harnessNote='Initial test runner hung on inherited child-process pipe after restart; saved load and fault observations retained. Process lifecycle helper changed to ignored stdio; recovery checks resumed separately. No node data reset.';
+ await test('quorum restoration resumes commits',async()=>{const p=ps[0],before=await p.getBlockNumber();await until(async()=>await p.getBlockNumber()>before);const admin=keys.loadWallet(path.join(runtime,'keys/admin.dpapi'),p),c=new ethers.Contract(report.contract,require('../artifacts/NFTIoTFinalV2.json').abi,admin),r=await(await c.registerPatient(ethers.Wallet.createRandom().address,ethers.hexlify(ethers.randomBytes(32)),{gasPrice:0,gasLimit:250000})).wait();assert.equal(r.status,1);return {before,after:await p.getBlockNumber(),transaction:r.hash};});
+ await test('fourth validator rejoins and agrees on block hash',async()=>{const r=spawnSync('powershell.exe',['-NoProfile','-File',path.join(root,'ops/research-node.ps1'),'-Action','start','-Index','3'],{stdio:'ignore',windowsHide:true,timeout:30000});assert.equal(r.status,0);const height=await ps[0].getBlockNumber();await until(async()=>await ps[3].getBlockNumber()>=height);const blocks=await Promise.all(ps.map(p=>p.getBlock(height)));assert.equal(new Set(blocks.map(b=>b.hash)).size,1);return {height,hash:blocks[0].hash};});
+ report.finished=new Date().toISOString();fs.writeFileSync(file,JSON.stringify(report,null,2));
+}
+main().catch(e=>{console.error(e.message);process.exitCode=1;}).finally(()=>ps.forEach(p=>p.destroy()));

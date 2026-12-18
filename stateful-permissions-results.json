@@ -1,0 +1,627 @@
+{
+  "date": "2026-11-18T09:41:23.650Z",
+  "scope": "Seeded state-transition model checks on Ganache; not formal verification or exhaustive fuzzing",
+  "results": [
+    {
+      "seed": 101,
+      "steps": 40,
+      "pass": true,
+      "trace": [
+        {
+          "step": 0,
+          "op": 4,
+          "expected": true
+        },
+        {
+          "step": 1,
+          "op": 4,
+          "expected": true
+        },
+        {
+          "step": 2,
+          "op": 6,
+          "expected": false
+        },
+        {
+          "step": 3,
+          "op": 1,
+          "expected": false
+        },
+        {
+          "step": 4,
+          "op": 1,
+          "expected": false
+        },
+        {
+          "step": 5,
+          "op": 6,
+          "expected": false
+        },
+        {
+          "step": 6,
+          "op": 3,
+          "expected": false
+        },
+        {
+          "step": 7,
+          "op": 6,
+          "expected": false
+        },
+        {
+          "step": 8,
+          "op": 4,
+          "expected": true
+        },
+        {
+          "step": 9,
+          "op": 4,
+          "expected": true
+        },
+        {
+          "step": 10,
+          "op": 5,
+          "expected": true
+        },
+        {
+          "step": 11,
+          "op": 1,
+          "expected": true
+        },
+        {
+          "step": 12,
+          "op": 5,
+          "expected": true
+        },
+        {
+          "step": 13,
+          "op": 1,
+          "expected": true
+        },
+        {
+          "step": 14,
+          "op": 7,
+          "expected": false
+        },
+        {
+          "step": 15,
+          "op": 2,
+          "expected": false
+        },
+        {
+          "step": 16,
+          "op": 2,
+          "expected": false
+        },
+        {
+          "step": 17,
+          "op": 6,
+          "expected": false
+        },
+        {
+          "step": 18,
+          "op": 0,
+          "expected": false
+        },
+        {
+          "step": 19,
+          "op": 3,
+          "expected": false
+        },
+        {
+          "step": 20,
+          "op": 3,
+          "expected": false
+        },
+        {
+          "step": 21,
+          "op": 5,
+          "expected": false
+        },
+        {
+          "step": 22,
+          "op": 4,
+          "expected": false
+        },
+        {
+          "step": 23,
+          "op": 5,
+          "expected": false
+        },
+        {
+          "step": 24,
+          "op": 5,
+          "expected": false
+        },
+        {
+          "step": 25,
+          "op": 3,
+          "expected": false
+        },
+        {
+          "step": 26,
+          "op": 5,
+          "expected": false
+        },
+        {
+          "step": 27,
+          "op": 2,
+          "expected": false
+        },
+        {
+          "step": 28,
+          "op": 5,
+          "expected": false
+        },
+        {
+          "step": 29,
+          "op": 4,
+          "expected": false
+        },
+        {
+          "step": 30,
+          "op": 2,
+          "expected": false
+        },
+        {
+          "step": 31,
+          "op": 3,
+          "expected": false
+        },
+        {
+          "step": 32,
+          "op": 7,
+          "expected": false
+        },
+        {
+          "step": 33,
+          "op": 3,
+          "expected": false
+        },
+        {
+          "step": 34,
+          "op": 0,
+          "expected": false
+        },
+        {
+          "step": 35,
+          "op": 4,
+          "expected": false
+        },
+        {
+          "step": 36,
+          "op": 7,
+          "expected": false
+        },
+        {
+          "step": 37,
+          "op": 1,
+          "expected": false
+        },
+        {
+          "step": 38,
+          "op": 7,
+          "expected": false
+        },
+        {
+          "step": 39,
+          "op": 6,
+          "expected": false
+        }
+      ]
+    },
+    {
+      "seed": 202,
+      "steps": 40,
+      "pass": true,
+      "trace": [
+        {
+          "step": 0,
+          "op": 1,
+          "expected": false
+        },
+        {
+          "step": 1,
+          "op": 1,
+          "expected": false
+        },
+        {
+          "step": 2,
+          "op": 7,
+          "expected": false
+        },
+        {
+          "step": 3,
+          "op": 2,
+          "expected": false
+        },
+        {
+          "step": 4,
+          "op": 0,
+          "expected": false
+        },
+        {
+          "step": 5,
+          "op": 6,
+          "expected": false
+        },
+        {
+          "step": 6,
+          "op": 7,
+          "expected": false
+        },
+        {
+          "step": 7,
+          "op": 3,
+          "expected": false
+        },
+        {
+          "step": 8,
+          "op": 3,
+          "expected": false
+        },
+        {
+          "step": 9,
+          "op": 7,
+          "expected": false
+        },
+        {
+          "step": 10,
+          "op": 5,
+          "expected": false
+        },
+        {
+          "step": 11,
+          "op": 2,
+          "expected": false
+        },
+        {
+          "step": 12,
+          "op": 6,
+          "expected": false
+        },
+        {
+          "step": 13,
+          "op": 3,
+          "expected": false
+        },
+        {
+          "step": 14,
+          "op": 5,
+          "expected": false
+        },
+        {
+          "step": 15,
+          "op": 6,
+          "expected": false
+        },
+        {
+          "step": 16,
+          "op": 7,
+          "expected": false
+        },
+        {
+          "step": 17,
+          "op": 3,
+          "expected": false
+        },
+        {
+          "step": 18,
+          "op": 2,
+          "expected": false
+        },
+        {
+          "step": 19,
+          "op": 6,
+          "expected": false
+        },
+        {
+          "step": 20,
+          "op": 2,
+          "expected": false
+        },
+        {
+          "step": 21,
+          "op": 6,
+          "expected": false
+        },
+        {
+          "step": 22,
+          "op": 5,
+          "expected": false
+        },
+        {
+          "step": 23,
+          "op": 3,
+          "expected": false
+        },
+        {
+          "step": 24,
+          "op": 4,
+          "expected": false
+        },
+        {
+          "step": 25,
+          "op": 2,
+          "expected": false
+        },
+        {
+          "step": 26,
+          "op": 0,
+          "expected": false
+        },
+        {
+          "step": 27,
+          "op": 1,
+          "expected": false
+        },
+        {
+          "step": 28,
+          "op": 4,
+          "expected": false
+        },
+        {
+          "step": 29,
+          "op": 5,
+          "expected": false
+        },
+        {
+          "step": 30,
+          "op": 7,
+          "expected": false
+        },
+        {
+          "step": 31,
+          "op": 3,
+          "expected": false
+        },
+        {
+          "step": 32,
+          "op": 7,
+          "expected": false
+        },
+        {
+          "step": 33,
+          "op": 5,
+          "expected": true
+        },
+        {
+          "step": 34,
+          "op": 0,
+          "expected": false
+        },
+        {
+          "step": 35,
+          "op": 6,
+          "expected": false
+        },
+        {
+          "step": 36,
+          "op": 2,
+          "expected": false
+        },
+        {
+          "step": 37,
+          "op": 4,
+          "expected": false
+        },
+        {
+          "step": 38,
+          "op": 5,
+          "expected": false
+        },
+        {
+          "step": 39,
+          "op": 0,
+          "expected": false
+        }
+      ]
+    },
+    {
+      "seed": 303,
+      "steps": 40,
+      "pass": true,
+      "trace": [
+        {
+          "step": 0,
+          "op": 6,
+          "expected": false
+        },
+        {
+          "step": 1,
+          "op": 5,
+          "expected": true
+        },
+        {
+          "step": 2,
+          "op": 0,
+          "expected": false
+        },
+        {
+          "step": 3,
+          "op": 2,
+          "expected": false
+        },
+        {
+          "step": 4,
+          "op": 7,
+          "expected": false
+        },
+        {
+          "step": 5,
+          "op": 6,
+          "expected": false
+        },
+        {
+          "step": 6,
+          "op": 4,
+          "expected": false
+        },
+        {
+          "step": 7,
+          "op": 0,
+          "expected": false
+        },
+        {
+          "step": 8,
+          "op": 1,
+          "expected": false
+        },
+        {
+          "step": 9,
+          "op": 2,
+          "expected": false
+        },
+        {
+          "step": 10,
+          "op": 5,
+          "expected": false
+        },
+        {
+          "step": 11,
+          "op": 3,
+          "expected": false
+        },
+        {
+          "step": 12,
+          "op": 0,
+          "expected": false
+        },
+        {
+          "step": 13,
+          "op": 5,
+          "expected": false
+        },
+        {
+          "step": 14,
+          "op": 2,
+          "expected": false
+        },
+        {
+          "step": 15,
+          "op": 1,
+          "expected": false
+        },
+        {
+          "step": 16,
+          "op": 3,
+          "expected": false
+        },
+        {
+          "step": 17,
+          "op": 0,
+          "expected": false
+        },
+        {
+          "step": 18,
+          "op": 3,
+          "expected": false
+        },
+        {
+          "step": 19,
+          "op": 0,
+          "expected": false
+        },
+        {
+          "step": 20,
+          "op": 1,
+          "expected": false
+        },
+        {
+          "step": 21,
+          "op": 7,
+          "expected": false
+        },
+        {
+          "step": 22,
+          "op": 6,
+          "expected": false
+        },
+        {
+          "step": 23,
+          "op": 1,
+          "expected": false
+        },
+        {
+          "step": 24,
+          "op": 4,
+          "expected": true
+        },
+        {
+          "step": 25,
+          "op": 2,
+          "expected": false
+        },
+        {
+          "step": 26,
+          "op": 3,
+          "expected": false
+        },
+        {
+          "step": 27,
+          "op": 0,
+          "expected": false
+        },
+        {
+          "step": 28,
+          "op": 4,
+          "expected": false
+        },
+        {
+          "step": 29,
+          "op": 7,
+          "expected": false
+        },
+        {
+          "step": 30,
+          "op": 4,
+          "expected": false
+        },
+        {
+          "step": 31,
+          "op": 2,
+          "expected": false
+        },
+        {
+          "step": 32,
+          "op": 7,
+          "expected": false
+        },
+        {
+          "step": 33,
+          "op": 7,
+          "expected": false
+        },
+        {
+          "step": 34,
+          "op": 1,
+          "expected": false
+        },
+        {
+          "step": 35,
+          "op": 7,
+          "expected": false
+        },
+        {
+          "step": 36,
+          "op": 6,
+          "expected": false
+        },
+        {
+          "step": 37,
+          "op": 7,
+          "expected": false
+        },
+        {
+          "step": 38,
+          "op": 2,
+          "expected": false
+        },
+        {
+          "step": 39,
+          "op": 2,
+          "expected": false
+        }
+      ]
+    }
+  ]
+}

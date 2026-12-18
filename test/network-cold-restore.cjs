@@ -1,0 +1,12 @@
+const fs=require('fs'),path=require('path'),assert=require('assert/strict'),{spawnSync}=require('child_process'),{ethers}=require('ethers');
+const root=path.join(__dirname,'..'),runtime='C:/Users/merry/tmp/iomt-four-validator',prior=require('../research-besu-results.json'),ps=Array.from({length:4},(_,i)=>new ethers.JsonRpcProvider(`http://127.0.0.1:${18600+i}`,undefined,{cacheTimeout:-1}));
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));function node(action,i,restored=false){const args=['-NoProfile','-File',path.join(root,'ops/research-node.ps1'),'-Action',action,'-Index',String(i)];if(restored)args.push('-Restored');const r=spawnSync('powershell.exe',args,{stdio:'ignore',windowsHide:true,timeout:30000});assert.equal(r.status,0);}
+async function main(){const height=(await ps[0].getBlockNumber())-2,hash=(await ps[0].getBlock(height)).hash,code=await ps[0].getCode(prior.contract),start=performance.now();
+ for(let i=0;i<4;i++)node('stop',i);await sleep(2000);
+ const source=path.resolve(runtime,'node3'),target=path.resolve(runtime,'node3-restored');assert.equal(path.dirname(target),path.resolve(runtime));assert.ok(!fs.existsSync(target),'Fresh restore target required');fs.cpSync(source,target,{recursive:true,errorOnExist:true,force:false});
+ for(let i=0;i<4;i++)node('start',i,i===3);
+ const end=Date.now()+180000;let ready=false;while(Date.now()<end){try{const heights=await Promise.all(ps.map(p=>p.getBlockNumber()));if(heights.every(h=>h>height+3)){ready=true;break;}}catch{}await sleep(1500);}assert.ok(ready,'Restart timed out');
+ const blocks=await Promise.all(ps.map(p=>p.getBlock(height))),codes=await Promise.all(ps.map(p=>p.getCode(prior.contract)));assert.ok(blocks.every(b=>b.hash===hash));assert.ok(codes.every(c=>c===code));
+ const evidence={date:new Date().toISOString(),pass:true,scope:'All four Java processes stopped; node3 RocksDB directory copied offline to fresh folder, then all restarted with original validator identities. Same machine/disk, not power outage.',historicalHeight:height,historicalHash:hash,contract:prior.contract,codeHash:ethers.keccak256(code),restartAndRestoreMs:performance.now()-start,restoredNode:3};fs.writeFileSync(path.join(root,'network-cold-restore-results.json'),JSON.stringify(evidence,null,2));console.log(JSON.stringify(evidence));
+}
+main().catch(e=>{console.error(e.message);process.exitCode=1;}).finally(()=>ps.forEach(p=>p.destroy()));

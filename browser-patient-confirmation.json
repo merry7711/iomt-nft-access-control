@@ -1,0 +1,11 @@
+{
+  "date": "2026-11-18T08:58:05.875Z",
+  "hash": "0xff04674101657d08e1b0af711f83f622a7a0a4c728aee45d4c1f7e0f190b55ec",
+  "status": 1,
+  "from": "0x3d779cd09dE5B2307880afadDA781E4f31B5d7b2",
+  "method": "confirmDevice",
+  "devicePatient": "0x3d779cd09dE5B2307880afadDA781E4f31B5d7b2",
+  "confirmed": true,
+  "requested": false,
+  "approved": false
+}

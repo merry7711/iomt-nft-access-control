@@ -1,0 +1,9 @@
+﻿{
+    "pilot-results.json":  "f2e0f67dd9a07375c21579fab1b964fe24f3db488a4e64b82ce256af7b66cc01",
+    "hardening-test-results.json":  "02f5e833e1890f16a8cb1ba94d6fb14ad4cfae48113ae23463d4724f83431a55",
+    "ops/key-vault.ps1":  "74fe63d420a4dfc4a923136df237b15cd4ae58f24d00290caa805b26d2e579c4",
+    "ops/keyring.cjs":  "01182f12fac29ea70eab32446886728d4e5d2987c03fc616f2abca301606732e",
+    "storage/vault.cjs":  "73fd35da56ff96ed64486e361d54ed347e7b24a10ddbc2b9e04aded8c00cb389",
+    "ops/pilot.cjs":  "20851101b58f7b056dc3e726371e8d0fc0bd842eb5479978a2ef5bf81abf5d8e",
+    "contracts/NFTIoTFinalV2.sol":  "6bf15c68269b1c0657afc5e0ece0da10c324781341f6649659d6f7a5a9c1ca16"
+}
